@@ -19,3 +19,20 @@ edge, sensor side up, both JST connectors free.
   by friction in the channel (`BOARD_SLOT` 1.65 mm for a 1.6 mm board).
 
 Not yet printed; the jaw and channel fits are untested.
+
+## Over-the-board version (`qwiic_over_clip.step` / `.stl`)
+
+Same jaws, but the sensor channel sits on a deck cantilevered inboard, so the sensor board is
+over the arena PCB instead of hanging off the edge. Flip the clip and the sensor is underneath,
+facing down.
+
+![over the board, and a second clip flipped](render_over_top.png)
+![the flipped clip seen from below](render_over_underside.png)
+
+- 21.7 x 10.7 x 26.7 mm, 2.5 cm3; overhangs the PCB edge by only 2.2 mm and reaches 19.5 mm
+  onto the board. Same print orientation, no supports.
+- Inboard of the 7 mm jaws the deck is 2.5 mm above the PCB surface (`OVER_CLEAR`), so it
+  clears small SMD parts. Raise `OVER_CLEAR` for taller parts.
+- Only the jaw on the far side from the sensor flexes; the sensor-side jaw is solid up to the deck.
+
+Not yet printed.

@@ -45,6 +45,7 @@ RAIL_T = 1.6                  # outer rail wall
 STOP_T = 1.0                  # corner stops at the bed end
 STOP_W = 4.0
 LENGTH = BOARD_L + STOP_T + 0.3
+OVER_CLEAR = 2.5              # "over" version: deck underside above the arena board surface
 
 Y_TOP = SLOT / 2 + JAW_T                      # top of the jaws / spine
 Y_BOT = -Y_TOP
@@ -90,6 +91,44 @@ def sensor_board():
     return rect(x0, x0 + BOARD_W, BOARD_Y0, BOARD_Y0 + BOARD_T, STOP_T, STOP_T + BOARD_L)
 
 
+# ---- "over" version: the sensor board sits over (or, clip flipped, under) the arena board ----
+OV_DECK0 = SLOT / 2 + max(OVER_CLEAR, JAW_T)       # deck underside
+OV_BOARD_Y0 = OV_DECK0 + BASE_T                    # underside of the sensor board
+OV_LIP0 = OV_BOARD_Y0 + BOARD_SLOT
+OV_LIP1 = OV_LIP0 + LIP_T
+OV_X1 = X_SPINE0                                   # channel: spine (outer rail) ... inboard rail
+OV_X0 = OV_X1 - BOARD_W - 2 * BOARD_SIDE_CLEAR
+
+
+def clip_over():
+    """Same jaws; the sensor channel is on a deck cantilevered inboard, OVER_CLEAR above the
+    arena board so it clears small parts. Flip the clip to put the sensor underneath."""
+    c = rect(-JAW_DEPTH, X_SPINE1, SLOT / 2, OV_DECK0)                 # top jaw (solid to the deck)
+    c = c.union(rect(-JAW_DEPTH, X_SPINE1, Y_BOT, -SLOT / 2))          # bottom jaw (the spring)
+    c = c.union(rect(X_SPINE0, X_SPINE1, Y_BOT, OV_LIP1))              # spine = outer rail
+    for sgn in (-1, 1):
+        c = c.union(cq.Workplane("XY").center(-JAW_DEPTH + 1.2, sgn * (SLOT / 2 + 0.6 - BUMP))
+                    .circle(0.6).extrude(LENGTH))
+    c = c.union(rect(OV_X0 - RAIL_T, X_SPINE1, OV_DECK0, OV_BOARD_Y0))  # deck
+    c = c.union(rect(OV_X0 - RAIL_T, OV_X0, OV_DECK0, OV_LIP1))         # inboard rail
+    c = c.union(rect(OV_X0 - RAIL_T, OV_X0 + LIP, OV_LIP0, OV_LIP1))    # inboard lip
+    c = c.union(rect(OV_X1 - LIP, X_SPINE1, OV_LIP0, OV_LIP1))          # outer lip
+    for x0 in (OV_X0, OV_X1 - STOP_W):
+        c = c.union(rect(x0, x0 + STOP_W, OV_BOARD_Y0, OV_LIP0, 0, STOP_T))
+    for sgn in (-1, 1):
+        wedge = (cq.Workplane("XY").polyline([(-JAW_DEPTH - 0.1, sgn * (SLOT / 2 - 0.1)),
+                                              (-JAW_DEPTH - 0.1, sgn * (SLOT / 2 + 0.9)),
+                                              (-JAW_DEPTH + 0.9, sgn * (SLOT / 2 - 0.1))])
+                 .close().extrude(LENGTH))
+        c = c.cut(wedge)
+    return c.clean()
+
+
+def sensor_board_over():
+    x0 = OV_X0 + BOARD_SIDE_CLEAR
+    return rect(x0, x0 + BOARD_W, OV_BOARD_Y0, OV_BOARD_Y0 + BOARD_T, STOP_T, STOP_T + BOARD_L)
+
+
 def arena_pcb(depth=30.0, margin=15.0):
     return rect(-depth, 0, -PCB_T / 2, PCB_T / 2, -margin, LENGTH + margin)
 
@@ -106,4 +145,15 @@ if __name__ == "__main__":
           f"clip vs arena PCB {vol(c.intersect(arena_pcb())):.3f} mm3 (the two bumps)")
     cq.exporters.export(c, os.path.join(here, "qwiic_edge_clip.step"))
     cq.exporters.export(c, os.path.join(here, "qwiic_edge_clip.stl"),
+                        tolerance=0.01, angularTolerance=0.1)
+
+    o = clip_over()
+    bb = o.val().BoundingBox()
+    print(f"over clip: solids {len(o.solids().vals())}  {vol(o) / 1000:.1f} cm3  "
+          f"{bb.xlen:.1f} x {bb.ylen:.1f} x {bb.zlen:.1f} mm; reaches {-bb.xmin:.1f} mm onto the "
+          f"arena board, deck {OV_DECK0 - PCB_T / 2:.1f} mm above it; "
+          f"vs sensor board {vol(o.intersect(sensor_board_over())):.4f} mm3; "
+          f"vs arena PCB {vol(o.intersect(arena_pcb())):.3f} mm3")
+    cq.exporters.export(o, os.path.join(here, "qwiic_over_clip.step"))
+    cq.exporters.export(o, os.path.join(here, "qwiic_over_clip.stl"),
                         tolerance=0.01, angularTolerance=0.1)
