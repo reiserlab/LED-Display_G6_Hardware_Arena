@@ -47,6 +47,6 @@ if __name__ == "__main__":
     y0, y1 = h.HOLE0_Y - 8, h.HOLE0_Y + h.HOLE_STEP + 8
     save("coupon_post_sensor_wand", wd.intersect(h.cbox(-20, 20, y0, y1, -1, 30)))
     save("coupon_post_fiber_wand", fw.intersect(h.cbox(-20, 20, y0, y1, -1, 30)))
-    # one board position of the sensor plate, and the cosine-corrector clamp
-    save("coupon_board_seat", wd.intersect(h.cbox(h.BOARD_PITCH / 2, 60, -40, h.NECK_Y0, -1, 30)))
+    # one board position of the sensor plate (with its two clamp screws), and the cosine-corrector clamp
+    save("coupon_board_seat", wd.intersect(h.cbox(h.BOARD_PITCH / 2 - 4, 60, -40, h.NECK_Y0, -1, 30)))
     save("coupon_cc_clamp", fw.intersect(h.cbox(-20, 20, -40, h.CLAMP_TOP + 6, -1, 30)))

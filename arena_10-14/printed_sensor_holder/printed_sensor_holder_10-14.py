@@ -15,7 +15,8 @@ Two printed parts, used with the printed top ring (../printed_top):
 
 Boards: Adafruit STEMMA QT 1.0 x 0.7 in format (25.4 x 17.78 mm, four 2.5 mm
 holes on a 20.32 x 12.7 mm pattern, sensor at the board center), mounted
-upright (long side vertical). Measured from Adafruit's TSL2591 board file;
+upright (long side vertical). Four pegs locate each board; four M3 screws
+beside the boards hold them down by the edges (head overlap about 0.9 mm). Measured from Adafruit's TSL2591 board file;
 the AS7343 (6477) and VEML7700 are assumed to share it.
 
   fiber wand  a second stick for the same hub: a pinch clamp for the 6.35 mm
@@ -47,7 +48,7 @@ N_ROWS = 2
 BOARD_W, BOARD_H, BOARD_T = 17.78, 25.4, 1.6
 HOLE_DX, HOLE_DY = 12.7 / 2, 20.32 / 2     # mounting holes from the board center
 N_BOARDS = 3
-BOARD_PITCH = 19.5            # center to center
+BOARD_PITCH = 21.5            # center to center (leaves room for an M3 screw between boards)
 
 # ---- shared ------------------------------------------------------------------
 POST_D = 10.0
@@ -68,8 +69,10 @@ Z_PIN = Z_TOP + 11.6          # hub cross holes (18.0 above the panel top edge)
 # ---- wand (print orientation: x across, y along the post, z up from the bed) --
 PLATE_T = 3.0
 PLATE_MARGIN = 1.8
-PEG_D, PEG_H = 2.2, 2.4       # locating pegs (two per board, diagonal)
-PILOT_D = 2.1                 # pilot holes for M2.5 screws (other diagonal)
+PEG_D, PEG_H = 2.2, 2.4       # locating pegs, one in each board hole
+CLAMP_SCREW_D = 2.8           # M3 self-tap holes beside the boards; the screw heads hold the board edges
+CLAMP_SCREW_GAP = (BOARD_PITCH - BOARD_W) / 2   # screw axis to board edge (1.86 mm)
+SCREW_PAD = 3.5               # plate beyond the outer screws
 POST_Z = 4.3                  # post axis above the bed (flat on the bed side)
 NECK_T = 6.0
 HOLE_STEP = ROW_PITCH / 4     # 11.25 mm between post holes
@@ -77,7 +80,7 @@ N_HOLES = 6                   # lowest: sensor center 78.75 mm down, wand end 93
 FIRST_DEPTH = 22.5            # sensor center below the panel top edge, hole 0
 HOLE0_Y = Z_PIN + FIRST_DEPTH  # hole 0 above the sensor center
 PLATE_HALF_H = BOARD_H / 2 + PLATE_MARGIN
-PLATE_HALF_W = (N_BOARDS - 1) / 2 * BOARD_PITCH + BOARD_W / 2 + PLATE_MARGIN
+PLATE_HALF_W = (N_BOARDS - 1) / 2 * BOARD_PITCH + BOARD_W / 2 + CLAMP_SCREW_GAP + SCREW_PAD
 NECK_Y0 = PLATE_HALF_H        # top of the plate
 POST_Y0 = NECK_Y0 + 4.5       # the round post starts here
 NECK_Y1 = POST_Y0 + 2.5       # nothing wider than the post above this
@@ -118,12 +121,13 @@ def wand():
     w = cbox(-PLATE_HALF_W, PLATE_HALF_W, -PLATE_HALF_H, PLATE_HALF_H, 0, PLATE_T)
     for i in range(N_BOARDS):
         cx = (i - (N_BOARDS - 1) / 2) * BOARD_PITCH
-        for sx, sy in ((-1, 1), (1, -1)):           # pegs
+        for sx, sy in ((-1, 1), (1, -1), (1, 1), (-1, -1)):   # pegs
             w = w.union(cq.Workplane("XY").circle(PEG_D / 2).extrude(PEG_H)
                         .translate((cx + sx * HOLE_DX, sy * HOLE_DY, PLATE_T)))
-        for sx, sy in ((1, 1), (-1, -1)):           # screw pilot holes
-            w = w.cut(cq.Workplane("XY").circle(PILOT_D / 2).extrude(PLATE_T + 2)
-                      .translate((cx + sx * HOLE_DX, sy * HOLE_DY, -1)))
+    for i in range(N_BOARDS + 1):                   # M3 clamp screws beside the boards
+        sx = (i - N_BOARDS / 2) * BOARD_PITCH
+        w = w.cut(cq.Workplane("XY").circle(CLAMP_SCREW_D / 2).extrude(PLATE_T + 2)
+                  .translate((sx, 0, -1)))
     # neck: thin web (the middle board's cable passes over it) + two side ribs
     leg_x = BOARD_PITCH / 2
     w = w.union(cbox(-leg_x - 2, leg_x + 2, NECK_Y0, POST_Y0, 0, PLATE_T))

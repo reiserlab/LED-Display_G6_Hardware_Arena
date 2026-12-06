@@ -11,16 +11,16 @@ Holds three Qwiic / STEMMA QT sensor boards on the arena axis, facing the panels
 | File | Part | Print |
 |---|---|---|
 | `sensor_spider_10-14.stl` | T-shaped bridge with a hub. Three notches underneath straddle the top ring at P2, at P9 and at the P5/P6 seam. | As exported, hub up. 215 × 122 × 27 mm, no supports (the notches are 9–11 mm bridges). |
-| `sensor_wand_10-14.stl` | Plate for three boards side by side on a Ø10 mm post with six pin holes. | As exported, pegs up. 60 × 117 × 9 mm, no supports. |
+| `sensor_wand_10-14.stl` | Plate for three boards side by side on a Ø10 mm post with six pin holes. | As exported, pegs up. 72 × 117 × 9 mm, no supports. |
 | `fiber_wand_10-14.stl` | Second stick for the same hub: a pinch clamp for the 6.35 mm barrel of an Ocean Optics CC-3 / CC-3-UV-S cosine corrector, on the same post with the same six holes. | As exported. 16 × 114 × 12 mm, no supports. |
 | `printed_sensor_holder_10-14.py` | Parametric source (CadQuery). Reads the ring dimensions from `../printed_top/printed_top_10-14.py` and checks both parts against the ring and the panels. | |
 
-Also needed: one 3 mm pin for the hub (an M3 × 25 screw works) and, to fix the boards, M2.5 screws (two per board, they self-tap into the 2.1 mm pilot holes).
+Hardware, all M3: one M3 × 25 (or longer) as the hub pin, four M3 × 6 or × 8 to hold the boards, and one M3 × 12 for the fiber-wand clamp.
 
 ## Use
 
 1. Put the top ring on the arena, then drop the spider onto it with its long bar across P2–P9 and the short arm on the P5/P6 seam.
-2. Fit the boards upright on the wand: two pegs locate each board, two M2.5 screws hold it. The Qwiic connectors end up at the top and bottom of each board.
+2. Fit the boards upright on the wand: four pegs locate each board. Drive the four M3 screws beside the boards (they self-tap into the plate) until their heads rest on the board edges; do not overtighten. The Qwiic connectors end up at the top and bottom of each board.
 3. Slide the post up through the hub and push the pin through the hub and one post hole.
 
 **Height.** Post hole 0 is the one nearest the sensors. Sensor center below the top edge of the top panel row:
@@ -33,7 +33,7 @@ Holes 0 and 4 are the centers of the top and bottom rows of the two-row arena, h
 
 **Direction.** The hub has seven cross holes, 360/14° apart, so the sensors can face the center of any of the ten panel columns, or one of the four empty slots for a background reading. The sensors face along the pin.
 
-**Sensor positions.** The middle sensor is on the arena axis; the outer two are 19.5 mm to either side. All three are at the same height and about 1 mm in front of the axis.
+**Sensor positions.** The middle sensor is on the arena axis; the outer two are 21.5 mm to either side. All three are at the same height and about 1 mm in front of the axis.
 
 ## Fiber wand (cosine corrector)
 
