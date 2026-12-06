@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Light-sensor holder for the G6 10-14 arena: three Qwiic / STEMMA QT boards
-on the arena axis, facing the panels, at selectable heights.
+"""Light-sensor holder for the G6 10-14 arena: one Qwiic / STEMMA QT board at a
+time on the arena axis, facing the panels, at selectable heights. The boards
+are swapped on the same seat, so every sensor measures from the same point.
 
 Two printed parts, used with the printed top ring (../printed_top):
 
@@ -8,15 +9,15 @@ Two printed parts, used with the printed top ring (../printed_top):
            underneath straddle the ring (at P2, at P9 and at the P5/P6 seam),
            so the hub is on the arena axis. The hub has seven cross holes,
            one per panel-slot direction (360/14 deg apart).
-  wand     a flat plate for three boards side by side, on a round post that
+  wand     a flat plate for one board, on a round post that
            slides through the hub. A 3 mm pin (M3 x 25 screw) through the hub
            and one of the six post holes sets the height; the hub hole chosen
-           sets which panel the sensors face.
+           sets which panel the sensor faces.
 
 Boards: Adafruit STEMMA QT 1.0 x 0.7 in format (25.4 x 17.78 mm, four 2.5 mm
 holes on a 20.32 x 12.7 mm pattern, sensor at the board center), mounted
-upright (long side vertical). Four pegs locate each board; four M3 screws
-beside the boards hold them down by the edges (head overlap about 0.9 mm). Measured from Adafruit's TSL2591 board file;
+upright (long side vertical). Four pegs hold the board (snap fit); two optional
+M3 screws beside it can hold it down by the edges (head overlap about 0.9 mm). Measured from Adafruit's TSL2591 board file;
 the AS7343 (6477) and VEML7700 are assumed to share it.
 
   fiber wand  a second stick for the same hub: a pinch clamp for the 6.35 mm
@@ -47,8 +48,8 @@ N_ROWS = 2
 # ---- sensor board (upright: x = across, y = up) ------------------------------
 BOARD_W, BOARD_H, BOARD_T = 17.78, 25.4, 1.6
 HOLE_DX, HOLE_DY = 12.7 / 2, 20.32 / 2     # mounting holes from the board center
-N_BOARDS = 3
-BOARD_PITCH = 21.5            # center to center (leaves room for an M3 screw between boards)
+N_BOARDS = 1                  # one board at a time, on the arena axis (swap boards to compare sensors)
+BOARD_PITCH = 21.5            # spacing of the two optional M3 hold-down screws, one each side of the board
 
 # ---- shared ------------------------------------------------------------------
 POST_D = 10.0
@@ -128,7 +129,7 @@ def wand():
         sx = (i - N_BOARDS / 2) * BOARD_PITCH
         w = w.cut(cq.Workplane("XY").circle(CLAMP_SCREW_D / 2).extrude(PLATE_T + 2)
                   .translate((sx, 0, -1)))
-    # neck: thin web (the middle board's cable passes over it) + two side ribs
+    # neck: thin web (the cable passes over it) + two side ribs
     leg_x = BOARD_PITCH / 2
     w = w.union(cbox(-leg_x - 2, leg_x + 2, NECK_Y0, POST_Y0, 0, PLATE_T))
     for sgn in (-1, 1):
