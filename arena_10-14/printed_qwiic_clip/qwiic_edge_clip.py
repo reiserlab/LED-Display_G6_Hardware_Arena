@@ -12,9 +12,10 @@ Side view (the part is this profile, extruded along the PCB edge):
 
   - Two jaws grip the 1.6 mm arena PCB; a bump on each narrows the mouth so the
     clip springs onto the edge.
-  - Outboard of the edge, the sensor board slides (long edge first) into two
+  - Outboard of the edge, the sensor board slides in like a drawer between two
     rails that hold it by its long edges. Two corner stops at the bed end keep
-    it from sliding through and leave the connector free.
+    it from sliding through and leave the connector free; a detent bump on the
+    free rail at the open end keeps it from sliding back out.
 
 Frame: x = outward from the PCB edge (edge at x = 0), y = up (PCB mid-plane at
 y = 0), z = along the edge. Print as exported: profile on the bed, no supports.
@@ -44,7 +45,10 @@ LIP_T = 1.2
 RAIL_T = 1.6                  # outer rail wall
 STOP_T = 1.0                  # corner stops at the bed end
 STOP_W = 4.0
-LENGTH = BOARD_L + STOP_T + 0.3
+DETENT = 0.5                  # bump on the free rail at the open end; the board clicks past it
+DETENT_GAP = 0.1              # board end to the start of the bump
+DETENT_L = 2.2                # extra clip length for the bump and its entry ramp
+LENGTH = BOARD_L + STOP_T + DETENT_GAP + DETENT_L
 OVER_CLEAR = 2.5              # "over" version: deck underside above the arena board surface
 
 Y_TOP = SLOT / 2 + JAW_T                      # top of the jaws / spine
@@ -62,6 +66,16 @@ def rect(x0, x1, y0, y1, z0=0.0, z1=LENGTH):
             .translate((x0, y0, z0)))
 
 
+def detent(x_wall, sgn, y0, y1):
+    """Bump on a rail wall, just past the end of the seated board. Growing along +z (up, in
+    the print) it rises at 45 deg, so it prints without support; the far side is a long
+    entry ramp. sgn = direction the bump sticks out (+1 / -1 along x)."""
+    z0 = STOP_T + BOARD_L + DETENT_GAP
+    pts = [(x_wall, z0), (x_wall + sgn * DETENT, z0 + DETENT),
+           (x_wall + sgn * DETENT, z0 + DETENT + 0.5), (x_wall, LENGTH)]
+    return cq.Workplane("XZ").polyline(pts).close().extrude(y1 - y0).translate((0, y1, 0))
+
+
 def clip():
     c = rect(-JAW_DEPTH, X_SPINE1, SLOT / 2, Y_TOP)                    # top jaw
     c = c.union(rect(-JAW_DEPTH, X_SPINE1, Y_BOT, -SLOT / 2))          # bottom jaw
@@ -75,6 +89,7 @@ def clip():
     c = c.union(rect(X_SPINE0, X_BOARD0 + LIP, Y_LIP0, Y_LIP1))         # inner lip
     for x0 in (X_BOARD0, X_BOARD1 - STOP_W):                            # corner stops
         c = c.union(rect(x0, x0 + STOP_W, BOARD_Y0, Y_LIP0, 0, STOP_T))
+    c = c.union(detent(X_BOARD1, -1, BOARD_Y0, Y_LIP0))                 # on the outer rail
     # lead-in on the jaws
     for sgn in (-1, 1):
         wedge = (cq.Workplane("XY").polyline([(-JAW_DEPTH - 0.1, sgn * (SLOT / 2 - 0.1)),
@@ -115,6 +130,7 @@ def clip_over():
     c = c.union(rect(OV_X1 - LIP, X_SPINE1, OV_LIP0, OV_LIP1))          # outer lip
     for x0 in (OV_X0, OV_X1 - STOP_W):
         c = c.union(rect(x0, x0 + STOP_W, OV_BOARD_Y0, OV_LIP0, 0, STOP_T))
+    c = c.union(detent(OV_X0, 1, OV_BOARD_Y0, OV_LIP0))                # on the inboard rail
     for sgn in (-1, 1):
         wedge = (cq.Workplane("XY").polyline([(-JAW_DEPTH - 0.1, sgn * (SLOT / 2 - 0.1)),
                                               (-JAW_DEPTH - 0.1, sgn * (SLOT / 2 + 0.9)),
