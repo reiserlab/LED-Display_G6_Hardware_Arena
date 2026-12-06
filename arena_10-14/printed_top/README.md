@@ -2,6 +2,12 @@
 
 A minimal 3D-printed ring that drops onto the top edge of the top row of panels and ties the ten columns together. It follows the 14-sided panel ring over the ten populated slots (P1–P10) and is open over the four empty slots.
 
+![front](render_front.png)
+
+![back](render_back.png)
+
+Renderings of the ring on the 10-14 arena with three rows of panels (the height of the panels above the arena board is approximate).
+
 ![sections](sections.png)
 
 ## Files

@@ -2,6 +2,8 @@
 
 Holds three Qwiic / STEMMA QT sensor boards on the arena axis, facing the panels, at ten selectable heights. It hangs from the printed top ring (`../printed_top`), so it centers itself.
 
+![render](render_with_holder.png)
+
 ![overview](overview.png)
 
 ## Parts
