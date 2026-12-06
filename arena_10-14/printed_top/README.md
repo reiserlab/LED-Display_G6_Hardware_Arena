@@ -6,7 +6,7 @@ A minimal 3D-printed ring that drops onto the top edge of the top row of panels 
 
 ![back](render_back.png)
 
-Renderings of the ring on the 10-14 arena with three rows of panels (the height of the panels above the arena board is approximate).
+Renderings of the ring on the 10-14 arena with two rows of panels (the height of the panels above the arena board is approximate).
 
 ![sections](sections.png)
 
@@ -30,7 +30,7 @@ The ring is held down by its own fit; there are no screws.
 
 - 209 × 175 × 8.4 mm, about 16 cm³. Fits a 220 × 220 mm bed.
 - 0.2 mm layers, 0.4 mm nozzle. PLA or PETG; use black to keep reflections down.
-- Clearance to the panel is 0.3 mm on every face (`CLEAR`). If the first print is tight or loose, change that one number and rebuild.
+- Clearance to the panel is 0.3 mm on every face (`CLEAR`), and 0.4 mm beside each receptacle end (`RIB_CLEAR`; the measured gap between neighbouring receptacles is about 2 mm). If the first print is tight or loose, change these and rebuild.
 
 ## Where the dimensions come from
 

@@ -44,6 +44,7 @@ BACK_PARTS_H = 1.635          # tallest other part near the top edge
 # ---- top ring (tune these) --------------------------------------------------
 PLATE_T = 2.4                 # plate on top of the panels
 CLEAR = 0.3                   # clearance to the panel, each face
+RIB_CLEAR = 0.4               # clearance beside each receptacle end (measured gap ~2 mm)
 WALL_T = 2.0                  # back wall thickness
 WALL_DEPTH = 6.0              # how far the back wall / ribs reach down
 LIP_T = 1.6                   # seam clip thickness (front lip is this + LED_H)
@@ -86,7 +87,7 @@ def slot_body():
     s = s.union(box(-big, big, A_WALL, A_OUT, -WALL_DEPTH, 0))       # back wall
     s = s.union(box(-big, big, A_IN, A_LIP, -LIP_DEPTH, 0))           # front lip
     for sgn in (-1, 1):
-        lo, hi = sorted((sgn * (REC_END + CLEAR), sgn * big))
+        lo, hi = sorted((sgn * (REC_END + RIB_CLEAR), sgn * big))
         s = s.union(box(lo, hi, A_BACK + CLEAR, A_WALL, -WALL_DEPTH, 0))  # seam rib
         if CLIP_DEPTH > 0:
             edge = A_CLIP * TAN
@@ -97,7 +98,7 @@ def slot_body():
 
 def end_cap(sgn):
     """Plate extension + rib past the free end of the first / last panel."""
-    u0 = REC_END + CLEAR
+    u0 = REC_END + RIB_CLEAR
     u1 = u0 + END_RIB_W
     lo, hi = sorted((sgn * u0, sgn * u1))
     rib = box(lo, hi, A_BACK + CLEAR, A_OUT, -WALL_DEPTH, PLATE_T)

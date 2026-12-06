@@ -10,7 +10,7 @@ Two printed parts, used with the printed top ring (../printed_top):
            one per panel-slot direction (360/14 deg apart).
   wand     a flat plate for three boards side by side, on a round post that
            slides through the hub. A 3 mm pin (M3 x 25 screw) through the hub
-           and one of the ten post holes sets the height; the hub hole chosen
+           and one of the six post holes sets the height; the hub hole chosen
            sets which panel the sensors face.
 
 Boards: Adafruit STEMMA QT 1.0 x 0.7 in format (25.4 x 17.78 mm, four 2.5 mm
@@ -40,8 +40,8 @@ top = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(top)
 
 # ---- arena -----------------------------------------------------------------
-ROW_PITCH = 45.4              # assumed vertical pitch of the panel rows
-N_ROWS = 3
+ROW_PITCH = 45.0              # vertical pitch of the panel rows (measured)
+N_ROWS = 2
 
 # ---- sensor board (upright: x = across, y = up) ------------------------------
 BOARD_W, BOARD_H, BOARD_T = 17.78, 25.4, 1.6
@@ -72,8 +72,8 @@ PEG_D, PEG_H = 2.2, 2.4       # locating pegs (two per board, diagonal)
 PILOT_D = 2.1                 # pilot holes for M2.5 screws (other diagonal)
 POST_Z = 4.3                  # post axis above the bed (flat on the bed side)
 NECK_T = 6.0
-HOLE_STEP = ROW_PITCH / 4     # 11.35 mm between post holes
-N_HOLES = 10
+HOLE_STEP = ROW_PITCH / 4     # 11.25 mm between post holes
+N_HOLES = 6                   # lowest: sensor center 78.75 mm down, wand end 93 mm down
 FIRST_DEPTH = 22.5            # sensor center below the panel top edge, hole 0
 HOLE0_Y = Z_PIN + FIRST_DEPTH  # hole 0 above the sensor center
 PLATE_HALF_H = BOARD_H / 2 + PLATE_MARGIN
@@ -144,7 +144,7 @@ def wand():
 # ---- fiber wand (print orientation; the diffuser faces the bed, -z) -------------
 CC_D = 6.35                   # cosine corrector barrel (CC-3 / CC-3-UV-S)
 CC_BORE_CLEAR = 0.25
-CLAMP_L = 14.0                # grip length along the barrel
+CLAMP_L = 12.0                # grip length along the barrel (14-15 mm available)
 CLAMP_HALF_W = 8.0
 CLAMP_TOP, CLAMP_BOTTOM = 8.0, -11.0
 SLIT_W = 1.2

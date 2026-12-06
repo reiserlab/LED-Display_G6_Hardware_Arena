@@ -3,6 +3,7 @@
 before printing the full-size parts. Each coupon is the real geometry, cut down.
 
 Run:  python3 test_coupons_10-14.py     (needs cadquery)
+Then python3 make_plate_3mf.py arranges them on one plate (test_coupons_plate.3mf).
 """
 import importlib.util
 import math
