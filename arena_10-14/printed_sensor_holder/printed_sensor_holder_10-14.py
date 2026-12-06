@@ -18,9 +18,14 @@ holes on a 20.32 x 12.7 mm pattern, sensor at the board center), mounted
 upright (long side vertical). Measured from Adafruit's TSL2591 board file;
 the AS7343 (6477) and VEML7700 are assumed to share it.
 
+  fiber wand  a second stick for the same hub: a pinch clamp for the 6.35 mm
+           barrel of an Ocean Optics CC-3 cosine corrector on an SMA fiber.
+           Same post holes, so the diffuser sits at the same heights as the
+           sensors. It faces the bed side of the print.
+
 Run:  python3 printed_sensor_holder_10-14.py     (needs cadquery)
-Writes sensor_spider_10-14.{step,stl} and sensor_wand_10-14.{step,stl}.
-Both STLs are in print orientation (no supports).
+Writes sensor_spider_10-14, sensor_wand_10-14 and fiber_wand_10-14 (.step, .stl).
+All STLs are in print orientation (no supports).
 """
 import importlib.util
 import math
@@ -136,9 +141,42 @@ def wand():
     return w.clean()
 
 
-def wand_in_arena(w, hole, facing_deg=0.0):
+# ---- fiber wand (print orientation; the diffuser faces the bed, -z) -------------
+CC_D = 6.35                   # cosine corrector barrel (CC-3 / CC-3-UV-S)
+CC_BORE_CLEAR = 0.25
+CLAMP_L = 14.0                # grip length along the barrel
+CLAMP_HALF_W = 8.0
+CLAMP_TOP, CLAMP_BOTTOM = 8.0, -11.0
+SLIT_W = 1.2
+SCREW_Y = -7.3                # M3 x 12 pinch screw across the slit
+FIBER_POST_Z = 2.5            # post axis above the bed = diffuser in front of the axis
+
+
+def fiber_wand():
+    """Print orientation. The barrel axis is at x = 0, y = 0, along z; the
+    diffuser face goes flush with the bed face (z = 0)."""
+    w = cbox(-CLAMP_HALF_W, CLAMP_HALF_W, CLAMP_BOTTOM, CLAMP_TOP, 0, CLAMP_L)
+    post = (cq.Workplane("XZ").circle(POST_D / 2).extrude(-(POST_Y1 - CLAMP_TOP + 2))
+            .translate((0, CLAMP_TOP - 2, FIBER_POST_Z)))
+    post = post.intersect(cbox(-POST_D, POST_D, 0, POST_Y1 + 1, 0, 2 * POST_D))
+    w = w.union(post)
+    w = w.cut(cq.Workplane("XY").circle((CC_D + CC_BORE_CLEAR) / 2).extrude(CLAMP_L + 2)
+              .translate((0, 0, -1)))
+    w = w.cut(cbox(-SLIT_W / 2, SLIT_W / 2, CLAMP_BOTTOM - 1, 0, -1, CLAMP_L + 1))
+    for x0, x1, d in ((-CLAMP_HALF_W - 1, 0, PIN_D), (0, CLAMP_HALF_W + 1, 2.8)):
+        w = w.cut(cq.Workplane("YZ").circle(d / 2).extrude(x1 - x0)
+                  .translate((x0, SCREW_Y, CLAMP_L / 2)))
+    for i in range(N_HOLES):
+        w = w.cut(cq.Workplane("XY").circle(PIN_D / 2).extrude(2 * POST_D)
+                  .translate((0, HOLE0_Y + i * HOLE_STEP, -1)))
+    return w.clean()
+
+
+def wand_in_arena(w, hole, facing_deg=0.0, post_z=POST_Z, flip=False):
     """The wand as installed: pinned at post hole `hole`, facing `facing_deg`."""
-    w = w.translate((0, 0, -POST_Z))                             # post axis -> origin
+    w = w.translate((0, 0, -post_z))                             # post axis -> origin
+    if flip:                                                     # faces the bed side
+        w = w.rotate((0, 0, 0), (0, 1, 0), 180)
     w = w.rotate((0, 0, 0), (1, 0, 0), 90)                       # wand y -> arena z
     w = w.rotate((0, 0, 0), (0, 0, 1), 90)                       # facing -> +x
     w = w.translate((0, 0, Z_PIN - (HOLE0_Y + hole * HOLE_STEP)))
@@ -150,9 +188,9 @@ def vol(wp):
 
 
 if __name__ == "__main__":
-    sp, wd = spider(), wand()
+    sp, wd, fw = spider(), wand(), fiber_wand()
     ring, panels = top.build(), top.panels()
-    for name, part in (("spider", sp), ("wand", wd)):
+    for name, part in (("spider", sp), ("wand", wd), ("fiber wand", fw)):
         bb = part.val().BoundingBox()
         print(f"{name}: solids {len(part.solids().vals())}  {vol(part) / 1000:.1f} cm3  "
               f"{bb.xlen:.1f} x {bb.ylen:.1f} x {bb.zlen:.1f} mm")
@@ -164,6 +202,10 @@ if __name__ == "__main__":
         print(f"hole {h}: sensor center {FIRST_DEPTH + h * HOLE_STEP:.2f} mm below the panel "
               f"top edge; wand z {bb.zmin:.1f}..{bb.zmax:.1f}; "
               f"wand vs spider {vol(placed.intersect(sp)):.4f} mm3")
+        placed = wand_in_arena(fw, h, 0.0, FIBER_POST_Z, flip=True)
+        bb = placed.val().BoundingBox()
+        print(f"   fiber wand: z {bb.zmin:.1f}..{bb.zmax:.1f}, diffuser face x = {bb.xmax:.2f}; "
+              f"vs spider {vol(placed.intersect(sp)):.4f} mm3")
     print("heights (mm below the panel top edge):",
           ", ".join(f"{i}:{FIRST_DEPTH + i * HOLE_STEP:.1f}" for i in range(N_HOLES)))
     cq.exporters.export(sp, os.path.join(HERE, "sensor_spider_10-14.step"))
@@ -172,4 +214,7 @@ if __name__ == "__main__":
                         tolerance=0.01, angularTolerance=0.1)
     cq.exporters.export(wd, os.path.join(HERE, "sensor_wand_10-14.step"))
     cq.exporters.export(wd, os.path.join(HERE, "sensor_wand_10-14.stl"),
+                        tolerance=0.01, angularTolerance=0.1)
+    cq.exporters.export(fw, os.path.join(HERE, "fiber_wand_10-14.step"))
+    cq.exporters.export(fw, os.path.join(HERE, "fiber_wand_10-14.stl"),
                         tolerance=0.01, angularTolerance=0.1)
