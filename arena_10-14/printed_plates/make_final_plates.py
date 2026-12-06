@@ -3,7 +3,7 @@
 part; opens in Bambu Studio and other slicers).
 
   plate1_top_ring_wands.3mf   the panel top ring, with the two wands inside it
-  plate2_spider_clips.3mf     the spider, the panel carriage and the two Qwiic clips
+  plate2_spider_clips.3mf     the spider, the panel carriage, the ring mount and the two Qwiic clips
 
 Run after the part scripts:  python3 make_final_plates.py     (needs trimesh)
 """
@@ -23,7 +23,7 @@ PLATES = {
     "plate2_spider_clips": [
         ["printed_sensor_holder/sensor_spider_10-14"],
         ["printed_sensor_holder/panel_carriage_10-14", "printed_qwiic_clip/qwiic_edge_clip",
-         "printed_qwiic_clip/qwiic_over_clip"],
+         "printed_qwiic_clip/qwiic_over_clip", "printed_sensor_holder/ring_mount_10-14"],
     ],
 }
 INSIDE = {"plate1_top_ring_wands": ["printed_sensor_holder/sensor_wand_10-14",

@@ -47,16 +47,17 @@ The carriage's pin hole runs along the bar, so the wand faces the panel (or, tur
 
 Not yet printed: the fit of the carriage on the rails (0.3 mm each side) and the ridge in the grooves are untested.
 
-## Ring mount (any panel) - draft
+## Ring mount (any panel)
 
 ![ring mount from inside](render_ring_mount_inside.png)
 ![ring mount from outside](render_ring_mount_outside.png)
 
 `ring_mount_10-14.stl`: a hub that hooks onto the top ring over the middle of any one panel, without the spider. A leg goes down the outside of the ring and a 1 mm barb hooks under the ring's outer wall; the arm rests on top of the ring and a small lip sits inside it. The weight of the wand tips the arm inward, which the barb resists, so it needs no hardware. Fit it tilted (barb first), then lower the hub end.
 
-- 46.5 x 24 x 34 mm, 16 cm3. One profile extruded along the ring: print it on its side as exported, no supports.
+- 46.5 x 45 x 34 mm, 24 cm3. Print it on its side as exported, no supports.
+- Centering: the lip inside the ring runs from one inner corner of the ring to the other. The panel faces on either side angle inward, so the mount cannot slide along the ring (0.2 mm play each way) and the post is centered on the panel. The body is therefore off-center on the hub: it reaches one corner, and a tab reaches the other.
 - Post axis 25 mm from the LED face (`RM_D`); pin hole at the hub height, along the radius, so the wand faces the panel and the height table holds.
-- Draft: not printed, not on the print plates. Centering along the ring is by eye (the mount is 24 mm wide on a 45 mm panel).
+- Not yet printed: the barb engagement, the tilt-on fit and the centering are untested.
 
 ## Fiber wand (cosine corrector)
 

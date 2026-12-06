@@ -176,13 +176,24 @@ RM_BARB_H = 1.5
 RM_LIP = 1.0                  # lip inside the ring (stops it sliding outward)
 RM_LIP_CLEAR = 0.4
 Z_WALL_BOTTOM = -top.WALL_DEPTH
+RM_INDEX_PLAY = 0.2           # each way along the ring, between the two inner corners
+RM_TAB_T = 3.0                # radial thickness of the centering tab
+_a = math.pi / top.N_SLOTS * 2          # angle between neighbouring panel faces
+# half-length of the inner lip that just fits between the ring's two inner corners
+RM_HALF = ((top.A_IN - RM_INDEX_PLAY * math.sin(_a))
+           - (top.A_IN - RM_LIP_CLEAR) * math.cos(_a)) / math.sin(_a)
 
 
 def ring_mount():
     """Arena frame, on the panel at 0 deg (P9); rotate about z for another panel. One x-z
     profile extruded along the ring, so it prints on its side without supports; the bore gets
     a small 45 deg roof on the up side. Fit it tilted: hook the barb under the ring's outer
-    wall, then lower the hub end until the arm rests on the ring."""
+    wall, then lower the hub end until the arm rests on the ring.
+
+    Centering: the lip inside the ring runs from one inner corner of the ring to the other
+    (the panel faces on either side angle inward), so the mount cannot slide along the ring.
+    The body reaches one corner (the bed side of the print); a tab on the other side reaches
+    the other corner and prints standing on the body."""
     x_out, x_in = top.A_OUT + CLEAR, top.A_IN - RM_LIP_CLEAR
     xh, r = top.A_LED - RM_D, HUB_D / 2
     z_barb = Z_WALL_BOTTOM - CLEAR
@@ -192,7 +203,15 @@ def ring_mount():
             (x_out - RM_BARB - CLEAR, z_barb), (x_out - RM_BARB - CLEAR, z_barb - RM_BARB_H),
             (x_out + RM_LEG_T, z_barb - RM_BARB_H), (x_out + RM_LEG_T, Z_TOP),
             (xh + r, Z_TOP), (xh + r, Z_TOP + HUB_H), (xh - r, Z_TOP + HUB_H)]
-    m = cq.Workplane("XZ").polyline(prof).close().extrude(RM_W / 2, both=True)
+    m = (cq.Workplane("XZ").polyline(prof).close().extrude(RM_HALF + RM_W / 2)
+         .translate((0, RM_W / 2, 0)))                       # y from -RM_HALF to RM_W / 2
+    tab = cbox(x_in - RM_TAB_T, x_in, RM_W / 2 - 1, RM_HALF, top.PLATE_T - RM_LIP, Z_TOP)
+    tab = tab.cut(cq.Workplane("XZ").polyline([(x_in - 0.6, top.PLATE_T - RM_LIP),
+                                               (x_in, top.PLATE_T - RM_LIP),
+                                               (x_in, top.PLATE_T - RM_LIP + 0.6)]).close()
+                  .extrude(100, both=True))
+    tab = tab.cut(cbox(x_in - 0.01, x_in + 5, -100, 100, top.PLATE_T, Z_TOP + 1))
+    m = m.union(tab)
     rb = (POST_D + BORE_CLEAR) / 2
     bore = cq.Workplane("XY").circle(rb).extrude(100).translate((xh, 0, -20))
     roof = (cq.Workplane("XY").polyline([(-rb * 0.7071, rb * 0.7071), (rb * 0.7071, rb * 0.7071),
@@ -330,7 +349,10 @@ if __name__ == "__main__":
                         os.path.join(HERE, "panel_carriage_10-14.stl"),
                         tolerance=0.01, angularTolerance=0.1)       # hub top on the bed
     cq.exporters.export(rm, os.path.join(HERE, "ring_mount_10-14.step"))
-    cq.exporters.export(rm.rotate((0, 0, 0), (1, 0, 0), 90).translate((0, 0, RM_W / 2)),
+    for dy in (-0.5, 0.5):          # centering: half a millimetre along the ring must collide
+        print(f"   shifted {dy:+.1f} mm along the ring: vs ring "
+              f"{vol(rm.translate((0, dy, 0)).intersect(ring)):.3f} mm3")
+    cq.exporters.export(rm.rotate((0, 0, 0), (1, 0, 0), 90).translate((0, 0, RM_HALF)),
                         os.path.join(HERE, "ring_mount_10-14.stl"),
                         tolerance=0.01, angularTolerance=0.1)       # on its side, roof up
     cq.exporters.export(wd, os.path.join(HERE, "sensor_wand_10-14.step"))
