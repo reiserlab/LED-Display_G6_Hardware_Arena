@@ -167,6 +167,43 @@ def carriage_in_arena(d, side=1):
     return carriage().translate((side * (top.A_LED - d), 0, Z_TOP))
 
 
+# ---- ring mount: a hub that hooks onto the top ring over any one panel ---------------
+RM_D = 25.0                   # post axis to the LED face
+RM_W = 24.0                   # width along the ring
+RM_LEG_T = 2.5                # leg down the outside of the ring
+RM_BARB = 1.0                 # hook under the ring's outer wall
+RM_BARB_H = 1.5
+RM_LIP = 1.0                  # lip inside the ring (stops it sliding outward)
+RM_LIP_CLEAR = 0.4
+Z_WALL_BOTTOM = -top.WALL_DEPTH
+
+
+def ring_mount():
+    """Arena frame, on the panel at 0 deg (P9); rotate about z for another panel. One x-z
+    profile extruded along the ring, so it prints on its side without supports; the bore gets
+    a small 45 deg roof on the up side. Fit it tilted: hook the barb under the ring's outer
+    wall, then lower the hub end until the arm rests on the ring."""
+    x_out, x_in = top.A_OUT + CLEAR, top.A_IN - RM_LIP_CLEAR
+    xh, r = top.A_LED - RM_D, HUB_D / 2
+    z_barb = Z_WALL_BOTTOM - CLEAR
+    prof = [(xh - r, Z_BOTTOM), (xh + r, Z_BOTTOM), (xh + r, top.PLATE_T - RM_LIP),
+            (x_in - 0.6, top.PLATE_T - RM_LIP), (x_in, top.PLATE_T - RM_LIP + 0.6),
+            (x_in, top.PLATE_T), (x_out, top.PLATE_T), (x_out, z_barb),
+            (x_out - RM_BARB - CLEAR, z_barb), (x_out - RM_BARB - CLEAR, z_barb - RM_BARB_H),
+            (x_out + RM_LEG_T, z_barb - RM_BARB_H), (x_out + RM_LEG_T, Z_TOP),
+            (xh + r, Z_TOP), (xh + r, Z_TOP + HUB_H), (xh - r, Z_TOP + HUB_H)]
+    m = cq.Workplane("XZ").polyline(prof).close().extrude(RM_W / 2, both=True)
+    rb = (POST_D + BORE_CLEAR) / 2
+    bore = cq.Workplane("XY").circle(rb).extrude(100).translate((xh, 0, -20))
+    roof = (cq.Workplane("XY").polyline([(-rb * 0.7071, rb * 0.7071), (rb * 0.7071, rb * 0.7071),
+                                         (0, rb * 1.4142)]).close().extrude(100)
+            .translate((xh, 0, -20)))
+    m = m.cut(bore).cut(roof)
+    m = m.cut(cq.Workplane("YZ").circle(PIN_D / 2).extrude(HUB_D + 4, both=True)
+              .translate((xh, 0, Z_PIN)))
+    return m.clean()
+
+
 def wand():
     """Print orientation. Sensor centers are at y = 0; boards sit on z = PLATE_T."""
     w = cbox(-PLATE_HALF_W, PLATE_HALF_W, -PLATE_HALF_H, PLATE_HALF_H, 0, PLATE_T)
@@ -274,6 +311,14 @@ if __name__ == "__main__":
               f"{vol(wf.intersect(cp)):.4f}, vs panels {vol(wf.intersect(panels)):.4f} mm3; "
               f"wand front x = {ws.val().BoundingBox().xmax:.1f}, fiber front x = "
               f"{wf.val().BoundingBox().xmax:.1f} (LED face {top.A_LED:.1f})")
+    rm = ring_mount()
+    bb = rm.val().BoundingBox()
+    ws = wand_in_arena(wd, 0, 0.0, x=top.A_LED - RM_D)
+    wf = wand_in_arena(fw, 0, 0.0, FIBER_POST_Z, flip=True, x=top.A_LED - RM_D)
+    print(f"ring mount: solids {len(rm.solids().vals())}  {vol(rm) / 1000:.1f} cm3  "
+          f"{bb.xlen:.1f} x {bb.ylen:.1f} x {bb.zlen:.1f} mm; vs ring {vol(rm.intersect(ring)):.4f}, "
+          f"vs panels {vol(rm.intersect(panels)):.4f}, sensor wand {vol(rm.intersect(ws)):.4f}, "
+          f"fiber wand {vol(rm.intersect(wf)):.4f} mm3")
     print("heights (mm below the panel top edge):",
           ", ".join(f"{i}:{FIRST_DEPTH + i * HOLE_STEP:.1f}" for i in range(N_HOLES)))
     cq.exporters.export(sp, os.path.join(HERE, "sensor_spider_10-14.step"))
@@ -284,6 +329,10 @@ if __name__ == "__main__":
     cq.exporters.export(car.rotate((0, 0, 0), (1, 0, 0), 180).translate((0, 0, HUB_H)),
                         os.path.join(HERE, "panel_carriage_10-14.stl"),
                         tolerance=0.01, angularTolerance=0.1)       # hub top on the bed
+    cq.exporters.export(rm, os.path.join(HERE, "ring_mount_10-14.step"))
+    cq.exporters.export(rm.rotate((0, 0, 0), (1, 0, 0), 90).translate((0, 0, RM_W / 2)),
+                        os.path.join(HERE, "ring_mount_10-14.stl"),
+                        tolerance=0.01, angularTolerance=0.1)       # on its side, roof up
     cq.exporters.export(wd, os.path.join(HERE, "sensor_wand_10-14.step"))
     cq.exporters.export(wd, os.path.join(HERE, "sensor_wand_10-14.stl"),
                         tolerance=0.01, angularTolerance=0.1)
