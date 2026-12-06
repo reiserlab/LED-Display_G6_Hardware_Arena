@@ -1,0 +1,175 @@
+#!/usr/bin/env python3
+"""Light-sensor holder for the G6 10-14 arena: three Qwiic / STEMMA QT boards
+on the arena axis, facing the panels, at selectable heights.
+
+Two printed parts, used with the printed top ring (../printed_top):
+
+  spider   a T-shaped bridge that drops onto the top ring. Three notches
+           underneath straddle the ring (at P2, at P9 and at the P5/P6 seam),
+           so the hub is on the arena axis. The hub has seven cross holes,
+           one per panel-slot direction (360/14 deg apart).
+  wand     a flat plate for three boards side by side, on a round post that
+           slides through the hub. A 3 mm pin (M3 x 25 screw) through the hub
+           and one of the ten post holes sets the height; the hub hole chosen
+           sets which panel the sensors face.
+
+Boards: Adafruit STEMMA QT 1.0 x 0.7 in format (25.4 x 17.78 mm, four 2.5 mm
+holes on a 20.32 x 12.7 mm pattern, sensor at the board center), mounted
+upright (long side vertical). Measured from Adafruit's TSL2591 board file;
+the AS7343 (6477) and VEML7700 are assumed to share it.
+
+Run:  python3 printed_sensor_holder_10-14.py     (needs cadquery)
+Writes sensor_spider_10-14.{step,stl} and sensor_wand_10-14.{step,stl}.
+Both STLs are in print orientation (no supports).
+"""
+import importlib.util
+import math
+import os
+
+import cadquery as cq
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+_spec = importlib.util.spec_from_file_location(
+    "top", os.path.join(HERE, "..", "printed_top", "printed_top_10-14.py"))
+top = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(top)
+
+# ---- arena -----------------------------------------------------------------
+ROW_PITCH = 45.4              # assumed vertical pitch of the panel rows
+N_ROWS = 3
+
+# ---- sensor board (upright: x = across, y = up) ------------------------------
+BOARD_W, BOARD_H, BOARD_T = 17.78, 25.4, 1.6
+HOLE_DX, HOLE_DY = 12.7 / 2, 20.32 / 2     # mounting holes from the board center
+N_BOARDS = 3
+BOARD_PITCH = 19.5            # center to center
+
+# ---- shared ------------------------------------------------------------------
+POST_D = 10.0
+BORE_CLEAR = 0.4              # hub bore = POST_D + this
+PIN_D = 3.4                   # holes for the 3 mm pin
+CLEAR = 0.3
+
+# ---- spider ------------------------------------------------------------------
+ARM_W = 12.0
+BRIDGE_T = 4.0                # thickness over the ring
+LUG_T = 2.5                   # part of the arm outside the ring
+Z_BOTTOM = -0.4               # underside; stays above the first LED row (-0.595)
+HUB_D = 24.0
+HUB_H = 20.0                  # above the arms
+Z_TOP = top.PLATE_T + BRIDGE_T
+Z_PIN = Z_TOP + 11.6          # hub cross holes (18.0 above the panel top edge)
+
+# ---- wand (print orientation: x across, y along the post, z up from the bed) --
+PLATE_T = 3.0
+PLATE_MARGIN = 1.8
+PEG_D, PEG_H = 2.2, 2.4       # locating pegs (two per board, diagonal)
+PILOT_D = 2.1                 # pilot holes for M2.5 screws (other diagonal)
+POST_Z = 4.3                  # post axis above the bed (flat on the bed side)
+NECK_T = 6.0
+HOLE_STEP = ROW_PITCH / 4     # 11.35 mm between post holes
+N_HOLES = 10
+FIRST_DEPTH = 22.5            # sensor center below the panel top edge, hole 0
+HOLE0_Y = Z_PIN + FIRST_DEPTH  # hole 0 above the sensor center
+PLATE_HALF_H = BOARD_H / 2 + PLATE_MARGIN
+PLATE_HALF_W = (N_BOARDS - 1) / 2 * BOARD_PITCH + BOARD_W / 2 + PLATE_MARGIN
+NECK_Y0 = PLATE_HALF_H        # top of the plate
+POST_Y0 = NECK_Y0 + 4.5       # the round post starts here
+NECK_Y1 = POST_Y0 + 2.5       # nothing wider than the post above this
+POST_Y1 = HOLE0_Y + (N_HOLES - 1) * HOLE_STEP + 6.0
+
+
+def cbox(x0, x1, y0, y1, z0, z1):
+    return (cq.Workplane("XY").box(x1 - x0, y1 - y0, z1 - z0, centered=False)
+            .translate((x0, y0, z0)))
+
+
+def spider():
+    """Arena frame: origin on the arena axis, z = 0 at the panel top edge."""
+    a = math.pi / top.N_SLOTS
+    x_out = top.A_OUT + CLEAR                       # notch, outside of the ring
+    x_in = top.A_IN - CLEAR                         # notch, inside of the ring
+    y_out = top.A_OUT / math.cos(a) + CLEAR         # ring corner at the 90 deg seam
+    y_in = (top.A_IN - math.sin(a) * ARM_W / 2) / math.cos(a) - CLEAR
+    s = cbox(-(x_out + LUG_T), x_out + LUG_T, -ARM_W / 2, ARM_W / 2, Z_BOTTOM, Z_TOP)
+    s = s.union(cbox(-ARM_W / 2, ARM_W / 2, 0, y_out + LUG_T, Z_BOTTOM, Z_TOP))
+    s = s.union(cq.Workplane("XY").circle(HUB_D / 2).extrude(Z_TOP + HUB_H - Z_BOTTOM)
+                .translate((0, 0, Z_BOTTOM)))
+    for sgn in (-1, 1):                             # notches over the ring
+        lo, hi = sorted((sgn * x_in, sgn * x_out))
+        s = s.cut(cbox(lo, hi, -ARM_W, ARM_W, Z_BOTTOM - 1, top.PLATE_T))
+    s = s.cut(cbox(-ARM_W, ARM_W, y_in, y_out, Z_BOTTOM - 1, top.PLATE_T))
+    s = s.cut(cq.Workplane("XY").circle((POST_D + BORE_CLEAR) / 2).extrude(100)
+              .translate((0, 0, -20)))
+    for k in range(top.N_SLOTS // 2):               # one cross hole per slot direction
+        hole = (cq.Workplane("YZ").circle(PIN_D / 2).extrude(HUB_D + 4, both=True)
+                .translate((0, 0, Z_PIN)).rotate((0, 0, 0), (0, 0, 1), k * 360.0 / top.N_SLOTS))
+        s = s.cut(hole)
+    return s.clean()
+
+
+def wand():
+    """Print orientation. Sensor centers are at y = 0; boards sit on z = PLATE_T."""
+    w = cbox(-PLATE_HALF_W, PLATE_HALF_W, -PLATE_HALF_H, PLATE_HALF_H, 0, PLATE_T)
+    for i in range(N_BOARDS):
+        cx = (i - (N_BOARDS - 1) / 2) * BOARD_PITCH
+        for sx, sy in ((-1, 1), (1, -1)):           # pegs
+            w = w.union(cq.Workplane("XY").circle(PEG_D / 2).extrude(PEG_H)
+                        .translate((cx + sx * HOLE_DX, sy * HOLE_DY, PLATE_T)))
+        for sx, sy in ((1, 1), (-1, -1)):           # screw pilot holes
+            w = w.cut(cq.Workplane("XY").circle(PILOT_D / 2).extrude(PLATE_T + 2)
+                      .translate((cx + sx * HOLE_DX, sy * HOLE_DY, -1)))
+    # neck: thin web (the middle board's cable passes over it) + two side ribs
+    leg_x = BOARD_PITCH / 2
+    w = w.union(cbox(-leg_x - 2, leg_x + 2, NECK_Y0, POST_Y0, 0, PLATE_T))
+    for sgn in (-1, 1):
+        lo, hi = sorted((sgn * (leg_x - 2), sgn * (leg_x + 2)))
+        w = w.union(cbox(lo, hi, NECK_Y0 - 3, NECK_Y1, 0, NECK_T))
+    w = w.union(cbox(-leg_x - 2, leg_x + 2, POST_Y0, NECK_Y1, 0, NECK_T))
+    post = (cq.Workplane("XZ").circle(POST_D / 2).extrude(-(POST_Y1 - POST_Y0))
+            .translate((0, POST_Y0, POST_Z)))
+    post = post.intersect(cbox(-POST_D, POST_D, POST_Y0 - 1, POST_Y1 + 1, 0, 2 * POST_D))
+    w = w.union(post)
+    for i in range(N_HOLES):
+        w = w.cut(cq.Workplane("XY").circle(PIN_D / 2).extrude(2 * POST_D)
+                  .translate((0, HOLE0_Y + i * HOLE_STEP, -1)))
+    return w.clean()
+
+
+def wand_in_arena(w, hole, facing_deg=0.0):
+    """The wand as installed: pinned at post hole `hole`, facing `facing_deg`."""
+    w = w.translate((0, 0, -POST_Z))                             # post axis -> origin
+    w = w.rotate((0, 0, 0), (1, 0, 0), 90)                       # wand y -> arena z
+    w = w.rotate((0, 0, 0), (0, 0, 1), 90)                       # facing -> +x
+    w = w.translate((0, 0, Z_PIN - (HOLE0_Y + hole * HOLE_STEP)))
+    return w.rotate((0, 0, 0), (0, 0, 1), facing_deg)
+
+
+def vol(wp):
+    return sum(s.Volume() for s in wp.solids().vals())
+
+
+if __name__ == "__main__":
+    sp, wd = spider(), wand()
+    ring, panels = top.build(), top.panels()
+    for name, part in (("spider", sp), ("wand", wd)):
+        bb = part.val().BoundingBox()
+        print(f"{name}: solids {len(part.solids().vals())}  {vol(part) / 1000:.1f} cm3  "
+              f"{bb.xlen:.1f} x {bb.ylen:.1f} x {bb.zlen:.1f} mm")
+    print(f"spider vs top ring: {vol(sp.intersect(ring)):.4f} mm3   "
+          f"spider vs panels: {vol(sp.intersect(panels)):.4f} mm3")
+    for h in (0, N_HOLES - 1):
+        placed = wand_in_arena(wd, h, 0.0)
+        bb = placed.val().BoundingBox()
+        print(f"hole {h}: sensor center {FIRST_DEPTH + h * HOLE_STEP:.2f} mm below the panel "
+              f"top edge; wand z {bb.zmin:.1f}..{bb.zmax:.1f}; "
+              f"wand vs spider {vol(placed.intersect(sp)):.4f} mm3")
+    print("heights (mm below the panel top edge):",
+          ", ".join(f"{i}:{FIRST_DEPTH + i * HOLE_STEP:.1f}" for i in range(N_HOLES)))
+    cq.exporters.export(sp, os.path.join(HERE, "sensor_spider_10-14.step"))
+    cq.exporters.export(sp.translate((0, 0, -Z_BOTTOM)),
+                        os.path.join(HERE, "sensor_spider_10-14.stl"),
+                        tolerance=0.01, angularTolerance=0.1)
+    cq.exporters.export(wd, os.path.join(HERE, "sensor_wand_10-14.step"))
+    cq.exporters.export(wd, os.path.join(HERE, "sensor_wand_10-14.stl"),
+                        tolerance=0.01, angularTolerance=0.1)
