@@ -10,7 +10,8 @@ Holds one Qwiic / STEMMA QT sensor board at a time on the arena axis, facing the
 
 | File | Part | Print |
 |---|---|---|
-| `sensor_spider_10-14.stl` | T-shaped bridge with a hub. Three notches underneath straddle the top ring at P2, at P9 and at the P5/P6 seam. | As exported, hub up. 215 × 122 × 27 mm, no supports (the notches are 9–11 mm bridges). |
+| `sensor_spider_10-14.stl` | T-shaped bridge with a hub. Three notches underneath straddle the top ring at P2, at P9 and at the P5/P6 seam. The P2–P9 bar is two rails with a slot between them, for the carriage. | As exported, hub up. 215 × 122 × 27 mm, no supports (the notches are 9–11 mm bridges). |
+| `panel_carriage_10-14.stl` | Second hub that slides on the P2–P9 bar, to put either wand in front of the middle of P2 or P9. | As exported, hub top on the bed. 24 × 27 × 24 mm, no supports. |
 | `sensor_wand_10-14.stl` | Plate for one board on a Ø10 mm post with six pin holes. | As exported, pegs up. 28.5 × 117 × 9 mm, no supports. |
 | `fiber_wand_10-14.stl` | Second stick for the same hub: a pinch clamp for the 6.35 mm barrel of an Ocean Optics CC-3 / CC-3-UV-S cosine corrector, on the same post with the same six holes. | As exported. 16 × 114 × 12 mm, no supports. |
 | `printed_sensor_holder_10-14.py` | Parametric source (CadQuery). Reads the ring dimensions from `../printed_top/printed_top_10-14.py` and checks both parts against the ring and the panels. | |
@@ -34,6 +35,17 @@ Holes 0 and 4 are the centers of the top and bottom rows of the two-row arena, h
 **Direction.** The hub has seven cross holes, 360/14° apart, so the sensors can face the center of any of the ten panel columns, or one of the four empty slots for a background reading. The sensors face along the pin.
 
 **Sensor position.** The board center is on the arena axis, with the sensor face about 1 mm in front of it. The three boards are swapped on the same seat (snap fit on four pegs), so each one measures from the same point.
+
+## Single-panel carriage
+
+![carriage](render_carriage.png)
+![carriage close-up](render_carriage_close.png)
+
+To measure one panel close up instead of from the arena axis, hang the wand in the carriage instead of the hub. The carriage sits on the two rails of the P2–P9 bar, on either side of the hub, so the wand is centered on P9 or on P2. A ridge under the carriage drops into one of six grooves across the rails: the post axis is then 15, 25, 35, 45, 55 or 65 mm from the LED face (the sensor face is about 1 mm closer, the diffuser 2.5 mm closer). Lift the carriage to move it; gravity holds it.
+
+The carriage's pin hole runs along the bar, so the wand faces the panel (or, turned round, away from it), and it is at the same height as the hub's, so the height table above holds. Both wands fit; the same M3 pin is used.
+
+Not yet printed: the fit of the carriage on the rails (0.3 mm each side) and the ridge in the grooves are untested.
 
 ## Fiber wand (cosine corrector)
 

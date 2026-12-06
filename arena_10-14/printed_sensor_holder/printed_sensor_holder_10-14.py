@@ -9,6 +9,8 @@ Two printed parts, used with the printed top ring (../printed_top):
            underneath straddle the ring (at P2, at P9 and at the P5/P6 seam),
            so the hub is on the arena axis. The hub has seven cross holes,
            one per panel-slot direction (360/14 deg apart).
+  carriage a second hub that slides on the P2-P9 bar (two rails with a slot), to put
+           either wand in front of the middle of P2 or P9 at indexed distances.
   wand     a flat plate for one board, on a round post that
            slides through the hub. A 3 mm pin (M3 x 25 screw) through the hub
            and one of the six post holes sets the height; the hub hole chosen
@@ -26,7 +28,8 @@ the AS7343 (6477) and VEML7700 are assumed to share it.
            sensors. It faces the bed side of the print.
 
 Run:  python3 printed_sensor_holder_10-14.py     (needs cadquery)
-Writes sensor_spider_10-14, sensor_wand_10-14 and fiber_wand_10-14 (.step, .stl).
+Writes sensor_spider_10-14, panel_carriage_10-14, sensor_wand_10-14 and fiber_wand_10-14
+(.step, .stl).
 All STLs are in print orientation (no supports).
 """
 import importlib.util
@@ -67,6 +70,19 @@ HUB_H = 20.0                  # above the arms
 Z_TOP = top.PLATE_T + BRIDGE_T
 Z_PIN = Z_TOP + 11.6          # hub cross holes (18.0 above the panel top edge)
 
+# ---- single-panel carriage: slides on the P2-P9 bar, which is two rails with a slot ----
+RAIL_W = 5.5                  # each rail
+SLOT_W = POST_D + 1.0         # the wand post hangs through the slot
+BAR_W = SLOT_W + 2 * RAIL_W   # the P2-P9 bar (22 mm)
+SLOT_X0 = HUB_D / 2 + 4.0     # slot start, from the arena axis
+SLOT_END_WALL = 4.0           # solid bar left before the ring notch
+INDEX_D = (15, 25, 35, 45, 55, 65)       # carriage stops: post axis to the LED face, mm
+INDEX_DEPTH = 1.0             # V grooves across the rail tops
+CAR_L = 24.0                  # carriage length along the bar
+CAR_BASE_T = 3.0
+CAR_SKIRT_T, CAR_SKIRT_H = 2.0, 4.0
+CAR_CLEAR = 0.3               # each side, skirts to rails
+
 # ---- wand (print orientation: x across, y along the post, z up from the bed) --
 PLATE_T = 3.0
 PLATE_MARGIN = 1.8
@@ -100,13 +116,17 @@ def spider():
     x_in = top.A_IN - CLEAR                         # notch, inside of the ring
     y_out = top.A_OUT / math.cos(a) + CLEAR         # ring corner at the 90 deg seam
     y_in = (top.A_IN - math.sin(a) * ARM_W / 2) / math.cos(a) - CLEAR
-    s = cbox(-(x_out + LUG_T), x_out + LUG_T, -ARM_W / 2, ARM_W / 2, Z_BOTTOM, Z_TOP)
+    s = cbox(-(x_out + LUG_T), x_out + LUG_T, -BAR_W / 2, BAR_W / 2, Z_BOTTOM, Z_TOP)
     s = s.union(cbox(-ARM_W / 2, ARM_W / 2, 0, y_out + LUG_T, Z_BOTTOM, Z_TOP))
     s = s.union(cq.Workplane("XY").circle(HUB_D / 2).extrude(Z_TOP + HUB_H - Z_BOTTOM)
                 .translate((0, 0, Z_BOTTOM)))
     for sgn in (-1, 1):                             # notches over the ring
         lo, hi = sorted((sgn * x_in, sgn * x_out))
-        s = s.cut(cbox(lo, hi, -ARM_W, ARM_W, Z_BOTTOM - 1, top.PLATE_T))
+        s = s.cut(cbox(lo, hi, -BAR_W, BAR_W, Z_BOTTOM - 1, top.PLATE_T))
+        lo, hi = sorted((sgn * SLOT_X0, sgn * (x_in - SLOT_END_WALL)))   # slot for the carriage
+        s = s.cut(cbox(lo, hi, -SLOT_W / 2, SLOT_W / 2, Z_BOTTOM - 1, Z_TOP + 1))
+        for d in INDEX_D:                           # index grooves on the rail tops
+            s = s.cut(index_key(INDEX_DEPTH).translate((sgn * (top.A_LED - d), 0, Z_TOP)))
     s = s.cut(cbox(-ARM_W, ARM_W, y_in, y_out, Z_BOTTOM - 1, top.PLATE_T))
     s = s.cut(cq.Workplane("XY").circle((POST_D + BORE_CLEAR) / 2).extrude(100)
               .translate((0, 0, -20)))
@@ -115,6 +135,36 @@ def spider():
                 .translate((0, 0, Z_PIN)).rotate((0, 0, 0), (0, 0, 1), k * 360.0 / top.N_SLOTS))
         s = s.cut(hole)
     return s.clean()
+
+
+def index_key(depth):
+    """90 deg V across the bar, point down, top face at z = 0 (groove cutter / carriage ridge)."""
+    return (cq.Workplane("XZ").polyline([(-depth, 0), (depth, 0), (0, -depth)]).close()
+            .extrude(BAR_W / 2 + 5, both=True))
+
+
+def carriage():
+    """Sits on the two rails of the P2-P9 bar; its ridge drops into an index groove. Origin on
+    the bore axis, z = 0 at the rail tops (arena z = Z_TOP). The cross hole runs along the bar,
+    at the same height as the hub's, so the wand faces the panel and the height table holds."""
+    half = BAR_W / 2 + CAR_CLEAR + CAR_SKIRT_T
+    c = cbox(-CAR_L / 2, CAR_L / 2, -half, half, 0, CAR_BASE_T)
+    c = c.union(cq.Workplane("XY").circle(HUB_D / 2).extrude(HUB_H))
+    for sgn in (-1, 1):                             # skirts outside the rails
+        lo, hi = sorted((sgn * (BAR_W / 2 + CAR_CLEAR), sgn * half))
+        c = c.union(cbox(-CAR_L / 2, CAR_L / 2, lo, hi, -CAR_SKIRT_H, 0))
+    ridge = index_key(INDEX_DEPTH - 0.2).intersect(cbox(-2, 2, -BAR_W / 2, BAR_W / 2, -2, 0.1))
+    c = c.union(ridge)
+    c = c.cut(cq.Workplane("XY").circle((POST_D + BORE_CLEAR) / 2).extrude(100)
+              .translate((0, 0, -20)))
+    c = c.cut(cq.Workplane("YZ").circle(PIN_D / 2).extrude(HUB_D + 4, both=True)
+              .translate((0, 0, Z_PIN - Z_TOP)))
+    return c.clean()
+
+
+def carriage_in_arena(d, side=1):
+    """Carriage at the stop d mm from the LED face of P9 (side = 1) or P2 (side = -1)."""
+    return carriage().translate((side * (top.A_LED - d), 0, Z_TOP))
 
 
 def wand():
@@ -177,15 +227,16 @@ def fiber_wand():
     return w.clean()
 
 
-def wand_in_arena(w, hole, facing_deg=0.0, post_z=POST_Z, flip=False):
-    """The wand as installed: pinned at post hole `hole`, facing `facing_deg`."""
+def wand_in_arena(w, hole, facing_deg=0.0, post_z=POST_Z, flip=False, x=0.0):
+    """The wand as installed: pinned at post hole `hole`, facing `facing_deg`; x = post axis
+    along the P2-P9 bar (0 = the hub, top.A_LED - d = the carriage at stop d)."""
     w = w.translate((0, 0, -post_z))                             # post axis -> origin
     if flip:                                                     # faces the bed side
         w = w.rotate((0, 0, 0), (0, 1, 0), 180)
     w = w.rotate((0, 0, 0), (1, 0, 0), 90)                       # wand y -> arena z
     w = w.rotate((0, 0, 0), (0, 0, 1), 90)                       # facing -> +x
     w = w.translate((0, 0, Z_PIN - (HOLE0_Y + hole * HOLE_STEP)))
-    return w.rotate((0, 0, 0), (0, 0, 1), facing_deg)
+    return w.rotate((0, 0, 0), (0, 0, 1), facing_deg).translate((x, 0, 0))
 
 
 def vol(wp):
@@ -193,9 +244,9 @@ def vol(wp):
 
 
 if __name__ == "__main__":
-    sp, wd, fw = spider(), wand(), fiber_wand()
+    sp, wd, fw, car = spider(), wand(), fiber_wand(), carriage()
     ring, panels = top.build(), top.panels()
-    for name, part in (("spider", sp), ("wand", wd), ("fiber wand", fw)):
+    for name, part in (("spider", sp), ("wand", wd), ("fiber wand", fw), ("carriage", car)):
         bb = part.val().BoundingBox()
         print(f"{name}: solids {len(part.solids().vals())}  {vol(part) / 1000:.1f} cm3  "
               f"{bb.xlen:.1f} x {bb.ylen:.1f} x {bb.zlen:.1f} mm")
@@ -211,12 +262,28 @@ if __name__ == "__main__":
         bb = placed.val().BoundingBox()
         print(f"   fiber wand: z {bb.zmin:.1f}..{bb.zmax:.1f}, diffuser face x = {bb.xmax:.2f}; "
               f"vs spider {vol(placed.intersect(sp)):.4f} mm3")
+    for d in (INDEX_D[0], INDEX_D[-1]):             # carriage at its nearest and farthest stop
+        x = top.A_LED - d
+        cp = carriage_in_arena(d)
+        ws = wand_in_arena(wd, 0, 0.0, x=x)
+        wf = wand_in_arena(fw, 0, 0.0, FIBER_POST_Z, flip=True, x=x)
+        print(f"carriage {d} mm from the LEDs: vs spider {vol(cp.intersect(sp)):.4f}, vs ring "
+              f"{vol(cp.intersect(ring)):.4f}; sensor wand vs spider {vol(ws.intersect(sp)):.4f}, "
+              f"vs carriage {vol(ws.intersect(cp)):.4f}, vs panels {vol(ws.intersect(panels)):.4f}; "
+              f"fiber wand vs spider {vol(wf.intersect(sp)):.4f}, vs carriage "
+              f"{vol(wf.intersect(cp)):.4f}, vs panels {vol(wf.intersect(panels)):.4f} mm3; "
+              f"wand front x = {ws.val().BoundingBox().xmax:.1f}, fiber front x = "
+              f"{wf.val().BoundingBox().xmax:.1f} (LED face {top.A_LED:.1f})")
     print("heights (mm below the panel top edge):",
           ", ".join(f"{i}:{FIRST_DEPTH + i * HOLE_STEP:.1f}" for i in range(N_HOLES)))
     cq.exporters.export(sp, os.path.join(HERE, "sensor_spider_10-14.step"))
     cq.exporters.export(sp.translate((0, 0, -Z_BOTTOM)),
                         os.path.join(HERE, "sensor_spider_10-14.stl"),
                         tolerance=0.01, angularTolerance=0.1)
+    cq.exporters.export(car, os.path.join(HERE, "panel_carriage_10-14.step"))
+    cq.exporters.export(car.rotate((0, 0, 0), (1, 0, 0), 180).translate((0, 0, HUB_H)),
+                        os.path.join(HERE, "panel_carriage_10-14.stl"),
+                        tolerance=0.01, angularTolerance=0.1)       # hub top on the bed
     cq.exporters.export(wd, os.path.join(HERE, "sensor_wand_10-14.step"))
     cq.exporters.export(wd, os.path.join(HERE, "sensor_wand_10-14.stl"),
                         tolerance=0.01, angularTolerance=0.1)
