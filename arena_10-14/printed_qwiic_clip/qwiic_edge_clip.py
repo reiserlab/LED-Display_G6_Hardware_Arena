@@ -14,8 +14,11 @@ Side view (the part is this profile, extruded along the PCB edge):
     clip springs onto the edge.
   - Outboard of the edge, the sensor board slides in like a drawer between two
     rails that hold it by its long edges. Two corner stops at the bed end keep
-    it from sliding through and leave the connector free; a detent bump on the
-    free rail at the open end keeps it from sliding back out.
+    it from sliding through and leave the connector free. The last 10 mm of the
+    free rail is cut loose from the base, so it is a spring finger; its hook
+    snaps behind the board and presses it against the stops. Small wedges at
+    the stop end take up the side and slot play there, so the seated board
+    cannot move in any direction.
 
 Frame: x = outward from the PCB edge (edge at x = 0), y = up (PCB mid-plane at
 y = 0), z = along the edge. Print as exported: profile on the bed, no supports.
@@ -45,9 +48,15 @@ LIP_T = 1.2
 RAIL_T = 1.6                  # outer rail wall
 STOP_T = 1.0                  # corner stops at the bed end
 STOP_W = 4.0
-DETENT = 0.6                  # bump on the free rail at the open end: 0.1 more than the side play
-DETENT_GAP = 0.1              # board end to the start of the bump
-DETENT_L = 3.0                # extra clip length for the bump and its entry ramp
+DETENT = 0.9                  # latch hook on the free rail at the open end (the rail end is a spring finger)
+DETENT_GAP = -0.6             # negative: the hook's 45 deg face bears on the board corner and
+                              # pushes it against the stops and the fixed rail (no play along the channel)
+DETENT_L = 3.5                # extra clip length for the hook and its entry ramp
+FINGER_L = 10.0               # length of free rail cut loose from the base, so it can flex
+FINGER_SLIT = 0.8
+SEAT_SIDE = 0.45              # wedge on the free rail at the stop end: takes up the side play there
+SEAT_UNDER = 0.2              # pads under the board at the stop end: take up the slot play there
+SEAT_L = 3.0                  # the wedges fade out over this length, so the board still slides in freely
 LENGTH = BOARD_L + STOP_T + DETENT_GAP + DETENT_L
 OVER_CLEAR = 2.5              # "over" version: deck underside above the arena board surface
 
@@ -76,6 +85,19 @@ def detent(x_wall, sgn, y0, y1):
     return cq.Workplane("XZ").polyline(pts).close().extrude(y1 - y0).translate((0, y1, 0))
 
 
+def seat(x_wall, sgn, x_lo, x_hi, y0, y1):
+    """Wedges at the stop end, thickest at the stops and fading out along the channel (they
+    shrink going up in the print, so no supports): one on the free rail wall, pushing the board
+    against the fixed rail, and two pads under the board edges, pushing it up under the lips."""
+    z1, z2 = STOP_T + 1.0, STOP_T + 1.0 + SEAT_L
+    side = (cq.Workplane("XZ").polyline([(x_wall, 0), (x_wall + sgn * SEAT_SIDE, 0),
+                                         (x_wall + sgn * SEAT_SIDE, z1), (x_wall, z2)]).close()
+            .extrude(y1 - y0).translate((0, y1, 0)))
+    pad = (cq.Workplane("YZ").polyline([(y0, 0), (y0 + SEAT_UNDER, 0), (y0 + SEAT_UNDER, z1),
+                                        (y0, z2)]).close().extrude(3.0))
+    return side.union(pad.translate((x_lo, 0, 0))).union(pad.translate((x_hi - 3.0, 0, 0)))
+
+
 def clip():
     c = rect(-JAW_DEPTH, X_SPINE1, SLOT / 2, Y_TOP)                    # top jaw
     c = c.union(rect(-JAW_DEPTH, X_SPINE1, Y_BOT, -SLOT / 2))          # bottom jaw
@@ -90,6 +112,9 @@ def clip():
     for x0 in (X_BOARD0, X_BOARD1 - STOP_W):                            # corner stops
         c = c.union(rect(x0, x0 + STOP_W, BOARD_Y0, Y_LIP0, 0, STOP_T))
     c = c.union(detent(X_BOARD1, -1, BOARD_Y0, Y_LIP0))                 # on the outer rail
+    c = c.union(seat(X_BOARD1, -1, X_BOARD0, X_BOARD1, BOARD_Y0, Y_LIP0))
+    c = c.cut(rect(X_BOARD1 - FINGER_SLIT, X_BOARD1, Y_BOT - 1, BOARD_Y0 + 0.01,
+                   LENGTH - FINGER_L, LENGTH + 1))                     # frees the rail end
     # lead-in on the jaws
     for sgn in (-1, 1):
         wedge = (cq.Workplane("XY").polyline([(-JAW_DEPTH - 0.1, sgn * (SLOT / 2 - 0.1)),
@@ -102,8 +127,8 @@ def clip():
 
 def sensor_board():
     """Stand-in for the sensor board, in place (for checks and renderings)."""
-    x0 = X_BOARD0 + BOARD_SIDE_CLEAR
-    return rect(x0, x0 + BOARD_W, BOARD_Y0, BOARD_Y0 + BOARD_T, STOP_T, STOP_T + BOARD_L)
+    x0, y0 = X_BOARD0 + 0.02, BOARD_Y0 + SEAT_UNDER      # seated: against the fixed rail, on the pads
+    return rect(x0, x0 + BOARD_W, y0, y0 + BOARD_T, STOP_T, STOP_T + BOARD_L)
 
 
 # ---- "over" version: the sensor board sits over (or, clip flipped, under) the arena board ----
@@ -131,6 +156,9 @@ def clip_over():
     for x0 in (OV_X0, OV_X1 - STOP_W):
         c = c.union(rect(x0, x0 + STOP_W, OV_BOARD_Y0, OV_LIP0, 0, STOP_T))
     c = c.union(detent(OV_X0, 1, OV_BOARD_Y0, OV_LIP0))                # on the inboard rail
+    c = c.union(seat(OV_X0, 1, OV_X0, OV_X1, OV_BOARD_Y0, OV_LIP0))
+    c = c.cut(rect(OV_X0, OV_X0 + FINGER_SLIT, OV_DECK0 - 1, OV_BOARD_Y0 + 0.01,
+                   LENGTH - FINGER_L, LENGTH + 1))
     for sgn in (-1, 1):
         wedge = (cq.Workplane("XY").polyline([(-JAW_DEPTH - 0.1, sgn * (SLOT / 2 - 0.1)),
                                               (-JAW_DEPTH - 0.1, sgn * (SLOT / 2 + 0.9)),
@@ -141,8 +169,8 @@ def clip_over():
 
 
 def sensor_board_over():
-    x0 = OV_X0 + BOARD_SIDE_CLEAR
-    return rect(x0, x0 + BOARD_W, OV_BOARD_Y0, OV_BOARD_Y0 + BOARD_T, STOP_T, STOP_T + BOARD_L)
+    x0, y0 = OV_X1 - 0.02 - BOARD_W, OV_BOARD_Y0 + SEAT_UNDER
+    return rect(x0, x0 + BOARD_W, y0, y0 + BOARD_T, STOP_T, STOP_T + BOARD_L)
 
 
 def arena_pcb(depth=30.0, margin=15.0):
@@ -157,7 +185,7 @@ if __name__ == "__main__":
     print(f"clip: solids {len(c.solids().vals())}  {vol(c) / 1000:.1f} cm3  "
           f"{bb.xlen:.1f} x {bb.ylen:.1f} x {bb.zlen:.1f} mm")
     print(f"mouth {SLOT - 2 * BUMP:.2f} mm for a {PCB_T} mm board; "
-          f"clip vs sensor board {vol(c.intersect(sensor_board())):.4f} mm3; "
+          f"clip vs seated sensor board {vol(c.intersect(sensor_board())):.4f} mm3 (the latch preload); "
           f"clip vs arena PCB {vol(c.intersect(arena_pcb())):.3f} mm3 (the two bumps)")
     cq.exporters.export(c, os.path.join(here, "qwiic_edge_clip.step"))
     cq.exporters.export(c, os.path.join(here, "qwiic_edge_clip.stl"),
