@@ -4,6 +4,7 @@ part; opens in Bambu Studio and other slicers).
 
   plate1_top_ring_wands.3mf   the panel top ring, with the two wands inside it
   sensor_wand_x1 / _x2.3mf    one or two more sensor wands (one per sensor board)
+  test_wand_and_clips.3mf     one sensor wand and the two clips, for a fit test
   clips_only.3mf              just the two Qwiic clips, for a quick reprint
   plate2_spider_clips.3mf     the spider, the panel carriage, the ring mount and the two Qwiic clips
 
@@ -30,6 +31,9 @@ PLATES = {
     "sensor_wand_x1": [["printed_sensor_holder/sensor_wand_10-14"]],
     "sensor_wand_x2": [["printed_sensor_holder/sensor_wand_10-14",
                         "printed_sensor_holder/sensor_wand_10-14"]],
+    "test_wand_and_clips": [["printed_sensor_holder/sensor_wand_10-14",
+                             "printed_qwiic_clip/qwiic_edge_clip",
+                             "printed_qwiic_clip/qwiic_over_clip"]],
     "clips_only": [["printed_qwiic_clip/qwiic_edge_clip", "printed_qwiic_clip/qwiic_over_clip"]],
 }
 INSIDE = {"plate1_top_ring_wands": ["printed_sensor_holder/sensor_wand_10-14",
