@@ -87,6 +87,8 @@ CAR_CLEAR = 0.3               # each side, skirts to rails
 PLATE_T = 3.0
 PLATE_MARGIN = 1.8
 PEG_D, PEG_H = 2.2, 2.4       # locating pegs, one in each board hole
+PEG_SPREAD = 0.2              # each peg moved outward, across the board, for a press fit
+                              # (0.15 takes up the hole clearance, the rest is interference)
 CLAMP_SCREW_D = 2.8           # M3 self-tap holes beside the boards; the screw heads hold the board edges
 CLAMP_SCREW_GAP = (BOARD_PITCH - BOARD_W) / 2   # screw axis to board edge (1.86 mm)
 SCREW_PAD = 3.5               # plate beyond the outer screws
@@ -230,7 +232,7 @@ def wand():
         cx = (i - (N_BOARDS - 1) / 2) * BOARD_PITCH
         for sx, sy in ((-1, 1), (1, -1), (1, 1), (-1, -1)):   # pegs
             w = w.union(cq.Workplane("XY").circle(PEG_D / 2).extrude(PEG_H)
-                        .translate((cx + sx * HOLE_DX, sy * HOLE_DY, PLATE_T)))
+                        .translate((cx + sx * (HOLE_DX + PEG_SPREAD), sy * HOLE_DY, PLATE_T)))
     for i in range(N_BOARDS + 1):                   # M3 clamp screws beside the boards
         sx = (i - N_BOARDS / 2) * BOARD_PITCH
         w = w.cut(cq.Workplane("XY").circle(CLAMP_SCREW_D / 2).extrude(PLATE_T + 2)
