@@ -714,6 +714,18 @@
         "SCL",
         "SDA"
       ],
+      "PMON": [
+        "PG",
+        "IMON",
+        "VMON",
+        "INT_N"
+      ],
+      "RNG": [
+        "A0_B",
+        "A0_C",
+        "A1_B",
+        "A1_C"
+      ],
       "PAN": [
         "CIPO_B0_P1",
         "CIPO_B0_P2",

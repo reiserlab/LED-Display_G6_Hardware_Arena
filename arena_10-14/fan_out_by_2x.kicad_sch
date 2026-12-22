@@ -2400,7 +2400,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+3.3V_L"
 			(at 166.37 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)

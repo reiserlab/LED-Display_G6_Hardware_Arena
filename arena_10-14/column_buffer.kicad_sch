@@ -2838,7 +2838,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+3.3V_L"
 			(at 183.896 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3475,7 +3475,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+3.3V_L"
 			(at 224.536 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5759,7 +5759,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+3.3V_L"
 			(at 224.536 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6012,7 +6012,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+3.3V_L"
 			(at 185.166 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)

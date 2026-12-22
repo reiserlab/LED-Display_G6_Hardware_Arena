@@ -11,15 +11,71 @@
 		(company "Reiser Lab @ Janelia | HHMI")
 	)
 	(lib_symbols)
+	(junction
+		(at 68.58 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ebd174e7-b17a-450d-87c0-62312fd2d184")
+	)
 	(bus
 		(pts
-			(xy 62.23 41.91) (xy 74.93 41.91)
+			(xy 186.69 49.53) (xy 193.04 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1b81581f-e586-4674-8612-975cf734140b")
+		(uuid "1aa3966d-6a45-4af1-a6ea-8b4702b4dd89")
+	)
+	(bus
+		(pts
+			(xy 62.23 41.91) (xy 68.58 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cc5acb1-2ef3-4498-85ac-3bbd93eaaf8b")
+	)
+	(bus
+		(pts
+			(xy 68.58 26.67) (xy 186.69 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24f2238c-ac85-4830-8796-881db6162bb1")
+	)
+	(bus
+		(pts
+			(xy 68.58 41.91) (xy 68.58 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e1dd128-cb0e-4cff-bd70-9b456762a2ae")
+	)
+	(bus
+		(pts
+			(xy 101.6 52.07) (xy 107.95 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "310f3a9c-8af2-4b8c-bc12-ababc4f2d75a")
+	)
+	(bus
+		(pts
+			(xy 68.58 41.91) (xy 74.93 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d992fcf-4a92-4e4a-893c-6b997e096d19")
 	)
 	(bus
 		(pts
@@ -33,6 +89,56 @@
 	)
 	(bus
 		(pts
+			(xy 107.95 52.07) (xy 107.95 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "777c9507-68a7-43cb-a649-f8f3d5af128d")
+	)
+	(bus
+		(pts
+			(xy 186.69 63.5) (xy 186.69 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "797f8b14-fce7-4e7f-9545-54d2e49a0f3d")
+	)
+	(bus
+		(pts
+			(xy 62.23 52.07) (xy 74.93 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8801dc0a-bee9-4baf-8200-77f34704891e")
+	)
+	(bus
+		(pts
+			(xy 186.69 26.67) (xy 186.69 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a87cfcff-aa61-4ca0-bc02-e2fd9b930f3f")
+	)
+	(bus
+		(pts
+			(xy 107.95 63.5) (xy 186.69 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bce7179b-f9b5-4cfa-bd51-aa192d172e3f")
+	)
+	(bus
+		(pts
 			(xy 62.23 48.26) (xy 74.93 48.26)
 		)
 		(stroke
@@ -40,6 +146,16 @@
 			(type default)
 		)
 		(uuid "ca8372fa-8e69-48db-a859-e807f389b32e")
+	)
+	(bus
+		(pts
+			(xy 186.69 41.91) (xy 193.04 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5deedc2-8e04-4d6c-bd81-c8d05663f934")
 	)
 	(bus
 		(pts
@@ -295,6 +411,26 @@
 				(justify left)
 			)
 		)
+		(pin "RNG{RNG}" output
+			(at 74.93 52.07 180)
+			(uuid "d4a87662-f5d7-4e02-8e6f-c7bd15204e33")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PMON{PMON}" input
+			(at 101.6 52.07 0)
+			(uuid "66cb4f24-0cb1-4664-8056-e9b84d4516ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "arena_10-14"
 				(path "/056666d2-2c8f-491c-bcad-db3c517779a8"
@@ -363,6 +499,16 @@
 				(justify right)
 			)
 		)
+		(pin "RNG{RNG}" input
+			(at 62.23 52.07 0)
+			(uuid "acd060b0-b17c-412a-8e8b-23e118dff417")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "arena_10-14"
 				(path "/056666d2-2c8f-491c-bcad-db3c517779a8"
@@ -409,6 +555,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "I2C{I2C}" bidirectional
+			(at 193.04 41.91 180)
+			(uuid "21ed2a4d-cfc6-4f02-b0f8-b39c83d6a3b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PMON{PMON}" output
+			(at 193.04 49.53 180)
+			(uuid "818ecbc9-7921-4ade-bca6-76adb6615cda")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
