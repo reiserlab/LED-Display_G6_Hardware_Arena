@@ -6,14 +6,50 @@
 	(paper "USLetter")
 	(title_block
 		(title "G6 Teensy 10-14 Arena")
-		(date "2026-10-26")
-		(rev "v1.0")
+		(date "2026-12-22")
+		(rev "v2.0")
 		(company "Reiser Lab @ Janelia | HHMI")
 	)
 	(lib_symbols)
+	(junction
+		(at 68.58 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "631bdee5-a84b-4974-959f-792d3fe23ce6")
+	)
 	(bus
 		(pts
-			(xy 62.23 41.91) (xy 74.93 41.91)
+			(xy 107.95 63.5) (xy 186.69 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16058a7d-7d65-48b8-af74-ee6a415194fa")
+	)
+	(bus
+		(pts
+			(xy 68.58 41.91) (xy 68.58 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "192cd019-cf74-4fbd-9bad-d1e027d3ec00")
+	)
+	(bus
+		(pts
+			(xy 186.69 48.26) (xy 193.04 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "199de976-f4ae-424e-abfa-135a05520874")
+	)
+	(bus
+		(pts
+			(xy 62.23 41.91) (xy 68.58 41.91)
 		)
 		(stroke
 			(width 0)
@@ -23,13 +59,73 @@
 	)
 	(bus
 		(pts
-			(xy 101.6 45.72) (xy 114.3 45.72)
+			(xy 101.6 48.26) (xy 107.95 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f58f3ed-4c96-4722-a3a7-8193827e0639")
+	)
+	(bus
+		(pts
+			(xy 68.58 41.91) (xy 74.93 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53c7b56b-8af8-4e13-8cc8-6e52e69175b5")
+	)
+	(bus
+		(pts
+			(xy 107.95 48.26) (xy 107.95 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64f05832-13bc-4a52-b93d-01c825c69f83")
+	)
+	(bus
+		(pts
+			(xy 101.6 41.91) (xy 114.3 41.91)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "771d8412-eb88-4911-8f6f-0ebcfa557f4c")
+	)
+	(bus
+		(pts
+			(xy 186.69 63.5) (xy 186.69 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ca16aac-9d17-4499-ae10-f8d8770297f9")
+	)
+	(bus
+		(pts
+			(xy 68.58 29.21) (xy 186.69 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8661fbb4-89a3-41b1-aba4-d75a95f1d335")
+	)
+	(bus
+		(pts
+			(xy 186.69 29.21) (xy 186.69 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d8ec089-beb8-4949-8348-a29d2d64275e")
 	)
 	(bus
 		(pts
@@ -40,6 +136,16 @@
 			(type default)
 		)
 		(uuid "ca8372fa-8e69-48db-a859-e807f389b32e")
+	)
+	(bus
+		(pts
+			(xy 186.69 40.64) (xy 193.04 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3e32c3d-286a-4ec7-acde-367bd3be100b")
 	)
 	(bus
 		(pts
@@ -102,7 +208,7 @@
 			)
 		)
 		(pin "TNY{TNY}" bidirectional
-			(at 114.3 45.72 180)
+			(at 114.3 41.91 180)
 			(uuid "52a025be-e25b-4fbf-9c68-89c262d60f66")
 			(effects
 				(font
@@ -276,7 +382,7 @@
 			)
 		)
 		(pin "TNY{TNY}" bidirectional
-			(at 101.6 45.72 0)
+			(at 101.6 41.91 0)
 			(uuid "7f8477b3-0275-41b9-8c85-a5b30fdd2b7b")
 			(effects
 				(font
@@ -293,6 +399,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "PMON{PMON}" input
+			(at 101.6 48.26 0)
+			(uuid "2d6456f8-f1fb-4213-921f-302b1d6aa5d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -409,6 +525,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "I2C{I2C}" bidirectional
+			(at 193.04 40.64 180)
+			(uuid "a17ba55c-8b3c-4c78-8cee-c532c5b6ef0d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PMON{PMON}" output
+			(at 193.04 48.26 180)
+			(uuid "f52a2da3-d28c-4cca-accb-e4c403b9e6d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

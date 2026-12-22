@@ -9,8 +9,8 @@
 	(paper "User" 381 381)
 	(title_block
 		(title "G6 10-14 Teensy Arena")
-		(date "2026-10-26")
-		(rev "v1.0")
+		(date "2026-12-22")
+		(rev "v2.0")
 		(company "Reiser Lab @ Janelia | HHMI")
 	)
 	(layers
@@ -148,7 +148,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(grid_origin 196 241)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
