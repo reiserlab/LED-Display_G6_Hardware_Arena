@@ -89,6 +89,16 @@
 	)
 	(bus
 		(pts
+			(xy 62.23 53.34) (xy 74.93 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "756a34db-85a7-49b8-8a3b-31e924e6448f")
+	)
+	(bus
+		(pts
 			(xy 101.6 41.91) (xy 114.3 41.91)
 		)
 		(stroke
@@ -411,6 +421,16 @@
 				(justify right)
 			)
 		)
+		(pin "RNG{RNG}" bidirectional
+			(at 74.93 53.34 180)
+			(uuid "fec4d99f-40d1-45d0-a45a-770718e50b12")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "arena_10-14"
 				(path "/056666d2-2c8f-491c-bcad-db3c517779a8"
@@ -472,6 +492,16 @@
 		(pin "AIN{AIN}" bidirectional
 			(at 62.23 48.26 0)
 			(uuid "d3397ebc-91a3-4bd2-8a15-686b94af8373")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RNG{RNG}" bidirectional
+			(at 62.23 53.34 0)
+			(uuid "b910bc52-5c31-4f9c-ba2e-d3b95323519a")
 			(effects
 				(font
 					(size 1.27 1.27)

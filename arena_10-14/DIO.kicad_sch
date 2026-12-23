@@ -1564,6 +1564,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 127 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "90a98153-70f9-4f51-9612-d58c7f0a335d")
 		)
@@ -1656,6 +1667,17 @@
 			)
 		)
 		(property "LCSC Part #" "C7843"
+			(at 111.76 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 111.76 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2053,6 +2075,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 139.7 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2eb35b8c-8a30-4c12-9928-10c4db80bb76")
 		)
@@ -2149,6 +2182,17 @@
 			)
 		)
 		(property "LCSC Part #" "C19712152"
+			(at 137.16 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 137.16 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2644,6 +2688,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 93.98 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "eb7bf7f5-21ca-4038-b9be-d8731b5bfb83")
 		)
@@ -2918,6 +2973,17 @@
 			)
 		)
 		(property "LCSC Part #" "C1525"
+			(at 154.94 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 154.94 129.54 0)
 			(hide yes)
 			(show_name no)

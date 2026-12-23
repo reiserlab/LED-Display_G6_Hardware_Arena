@@ -10,4 +10,5 @@
 	(lib (name "TVS_Unidirectional") (type "KiCad") (uri "${KIPRJMOD}/TVS_Unidirectional.kicad_sym") (options "") (descr ""))
 	(lib (name "AP2114H") (type "KiCad") (uri "${KIPRJMOD}/AP2114H.kicad_sym") (options "") (descr ""))
 	(lib (name "arena_power") (type "KiCad") (uri "${KIPRJMOD}/arena_power.kicad_sym") (options "") (descr ""))
+	(lib (name "TMUX7212") (type "KiCad") (uri "${KIPRJMOD}/TMUX7212.kicad_sym") (options "") (descr ""))
 )

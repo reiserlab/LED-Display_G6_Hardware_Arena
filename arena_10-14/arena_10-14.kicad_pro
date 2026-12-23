@@ -696,6 +696,12 @@
           "label": "MPN",
           "name": "MPN",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -800,6 +806,12 @@
         "PG",
         "IMON"
       ],
+      "RNG": [
+        "A1_PM5V",
+        "A1_PM10V",
+        "A2_PM5V",
+        "A2_PM10V"
+      ],
       "TNY": [
         "CIPO_B0",
         "CIPO_B1",
@@ -882,7 +894,7 @@
         "uuid": "056666d2-2c8f-491c-bcad-db3c517779a8"
       }
     ],
-    "used_designators": "#FLG1-9,#PWR1-560,C1-173,D1-9,F1-24,FID1-6,H1-13,J1-37,JP1-3,L1,P1-12,Q2-3,R1-256,SW1-2,TP1-17,U1-135",
+    "used_designators": "#FLG1-9,#PWR1-575,C1-176,D1-9,F1-24,FID1-6,H1-13,J1-37,JP1-3,L1,P1-12,Q2-3,R1-256,R258-265,R276,SW1-2,TP1-17,U1-135",
     "variants": []
   },
   "sheets": [
@@ -1143,8 +1155,24 @@
       "DIO3"
     ],
     [
+      "dbc33000-5a98-487a-aab5-8cd5a7787b81",
+      "Analog Input 1"
+    ],
+    [
+      "deb1ec95-3d10-4257-8129-414bd21440e8",
+      "Analog Input 2"
+    ],
+    [
+      "99b23945-bf5e-4258-911a-615fb36d87be",
+      "Range Switch 1"
+    ],
+    [
       "d96daf24-ea5c-417f-ad13-9d32347ba506",
       "CIPO B1 Enable for P6"
+    ],
+    [
+      "a51c8814-8a36-4ac2-aed2-74340a97ff4e",
+      "Range Switch 2"
     ],
     [
       "22e744c9-b090-495f-8a7a-6f172c4fef79",

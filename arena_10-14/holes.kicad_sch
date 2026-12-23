@@ -2009,6 +2009,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 45.72 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "arena_10-14"
 				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/3f6f12ad-0207-48b9-8360-f583cf48d0a1"
@@ -2077,6 +2088,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 95.25 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 95.25 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -2234,6 +2256,17 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
+			(at 68.58 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 68.58 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -2555,6 +2588,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 40.64 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a6d84038-8d5a-435b-b20e-bf21bd89d578")
 		)
@@ -2702,6 +2746,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 45.72 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 45.72 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -2871,6 +2926,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 50.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bce38ed6-1e5d-4b29-ac4b-3d8918f91e2b")
 		)
@@ -2940,6 +3006,17 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
+			(at 57.15 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 57.15 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3028,6 +3105,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 31.75 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e3caaead-032e-4fa6-9a7c-8ab2de43e9d0")
 		)
@@ -3099,6 +3187,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 137.16 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 137.16 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3257,6 +3356,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 77.47 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 77.47 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3426,6 +3536,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 118.11 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f538e9ab-b014-4c8f-990f-ec2770fd888f")
 		)
@@ -3573,6 +3694,17 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
+			(at 80.01 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 80.01 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3739,6 +3871,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 127 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "306dd8ec-ef53-465b-86f8-d9a8f25b2151")
 		)
@@ -3810,6 +3953,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 68.58 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 68.58 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3901,6 +4055,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 86.36 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c29197dc-54ac-4eb2-9f25-a3e516333bae")
 		)
@@ -3972,6 +4137,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 146.05 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 146.05 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -4061,6 +4237,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 91.44 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "arena_10-14"
 				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/3f6f12ad-0207-48b9-8360-f583cf48d0a1"
@@ -4127,6 +4314,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 66.04 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 66.04 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4520,6 +4718,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 59.69 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 59.69 27.94 0)
 			(hide yes)
 			(show_name no)

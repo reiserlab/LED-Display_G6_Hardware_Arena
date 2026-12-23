@@ -8859,6 +8859,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 128.27 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ea67129b-6992-4cae-a3a1-a7fe7be89d74")
 		)
@@ -8964,6 +8975,17 @@
 			)
 		)
 		(property "MPN" "CC0402KRX7R9BB331"
+			(at 77.47 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 77.47 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -9244,6 +9266,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 215.9 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "447b94ec-d3ac-400c-ae91-97cf2faf7daa")
 		)
@@ -9347,6 +9380,17 @@
 			)
 		)
 		(property "MPN" "AP2114H-3.3TRG1"
+			(at 30.48 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 30.48 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -9630,6 +9674,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 217.17 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0c155cf0-4de3-46fd-b585-20909d2b1531")
 		)
@@ -9713,6 +9768,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 220.98 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "db4dd922-8723-4113-960c-edac8ad20f0a")
 		)
@@ -9783,6 +9849,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 208.28 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 208.28 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -9895,6 +9972,17 @@
 			)
 		)
 		(property "MPN" "CL31B106KBHNNNE"
+			(at 195.58 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 195.58 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -10019,6 +10107,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 176.53 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "aa0cca65-3ff8-441f-85a3-327e120bb00a")
 		)
@@ -10091,6 +10190,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 196.85 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 196.85 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -10213,6 +10323,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 109.22 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6d66904f-6a11-4f4a-a9cb-3d094267601a")
 		)
@@ -10318,6 +10439,17 @@
 			)
 		)
 		(property "MPN" "TPD1E10B06DPYR"
+			(at 57.15 184.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 57.15 184.15 90)
 			(hide yes)
 			(show_name no)
@@ -10567,6 +10699,17 @@
 			)
 		)
 		(property "LCSC Part #" "C108769"
+			(at 254 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 254 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10849,6 +10992,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 146.05 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "46daac2a-7713-4447-9a02-6c1f25a5f648")
 		)
@@ -10964,6 +11118,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 123.19 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7d44d554-d276-4447-8a51-83897a02c396")
 		)
@@ -11066,6 +11231,17 @@
 			)
 		)
 		(property "MPN" "RT0402BRD07150KL"
+			(at 87.63 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 87.63 30.48 90)
 			(hide yes)
 			(show_name no)
@@ -11270,6 +11446,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 69.85 184.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0215776d-65d2-4fbf-87c1-bb6d3f31e06d")
 		)
@@ -11452,6 +11639,17 @@
 			)
 		)
 		(property "MPN" "TLV6710DDCR"
+			(at 127 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 127 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -11657,6 +11855,17 @@
 			)
 		)
 		(property "MPN" "CL31B106KBHNNNE"
+			(at 228.6 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 228.6 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -12015,6 +12224,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 43.18 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bc809a81-0284-4afd-99f2-39e9ec6fc1f8")
 		)
@@ -12119,6 +12339,17 @@
 			)
 		)
 		(property "MPN" "CC0402KRX7R9BB223"
+			(at 119.38 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 119.38 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -12399,6 +12630,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 186.69 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e70609bc-4c9c-424a-8cdb-8499d854a03b")
 		)
@@ -12514,6 +12756,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 172.72 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "95fe80cf-9ebf-4709-89cc-54330839eb24")
 		)
@@ -12617,6 +12870,17 @@
 			)
 		)
 		(property "MPN" "MC-107DMS"
+			(at 31.75 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 31.75 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -12777,6 +13041,17 @@
 			)
 		)
 		(property "MPN" "FUSB302BMPX"
+			(at 92.71 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 92.71 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -13029,6 +13304,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 229.87 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "27c3731f-5a38-4d56-a9fb-94cdde8ca64f")
 		)
@@ -13225,6 +13511,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 54.61 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ed3660b6-edc7-4699-af78-dbbb9c846398")
 		)
@@ -13407,6 +13704,17 @@
 			)
 		)
 		(property "MPN" "FRC0402F3652TS"
+			(at 100.33 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 100.33 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13610,6 +13918,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 62.23 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "45f2c676-5cd1-4ff2-a898-4c2b2a843688")
 		)
@@ -13793,6 +14112,17 @@
 			)
 		)
 		(property "MPN" "0402WGF1001TCE"
+			(at 137.16 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 137.16 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -14042,6 +14372,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 190.5 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "904306f0-be57-438b-b5b8-9cd734ebbe69")
 		)
@@ -14154,6 +14495,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 17.78 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0551e72d-bdc7-4d9d-9598-f043a369f47d")
 		)
@@ -14225,6 +14577,17 @@
 		)
 		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
 			(at 54.61 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
+			(at 54.61 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14349,6 +14712,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 87.63 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c31f2020-9b60-460c-a8af-ded647cf1086")
 		)
@@ -14454,6 +14828,17 @@
 			)
 		)
 		(property "MPN" "1206B475K500NT"
+			(at 44.45 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 44.45 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -14615,6 +15000,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 232.41 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 232.41 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -14814,6 +15210,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 156.21 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a7427f97-5f01-40aa-9da1-c868858d76b4")
 		)
@@ -14929,6 +15336,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 203.2 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "001de158-5131-4a3f-ab9c-979a56564899")
 		)
@@ -15034,6 +15452,17 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
+			(at 160.02 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 160.02 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -15195,6 +15624,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 220.98 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 220.98 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -15471,6 +15911,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 212.09 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a24b98d6-9d46-4fcd-8aca-4f204c8caf0c")
 		)
@@ -15642,6 +16093,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 254 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "facd2a56-ec7b-4da7-bafe-c9f2641ddd1a")
 		)
@@ -15746,6 +16208,17 @@
 			)
 		)
 		(property "MPN" "HX SS12D10G6-WJ"
+			(at 83.82 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 83.82 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -15862,6 +16335,17 @@
 			)
 		)
 		(property "MPN" "TPS259823ONRGET"
+			(at 154.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 154.94 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -16049,6 +16533,17 @@
 			)
 		)
 		(property "MPN" "1206B475K500NT"
+			(at 215.9 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 215.9 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -16252,6 +16747,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 163.83 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "35c8ae44-9745-47f5-8070-3357589aac8f")
 		)
@@ -16444,6 +16950,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 63.5 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4e607975-eaa4-4629-abc6-74b6edb7f1a4")
 		)
@@ -16558,6 +17075,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 72.39 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6789b708-1205-4b31-a05f-076d362061a7")
 		)
@@ -16628,6 +17156,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 255.27 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 255.27 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -16918,6 +17457,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 204.47 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fff4b9c2-19ea-449b-b8cc-cff3321b4be2")
 		)
@@ -17190,6 +17740,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 92.71 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b480569c-69e2-4447-a8b4-fe1e232ddc86")
 		)
@@ -17373,6 +17934,17 @@
 			)
 		)
 		(property "MPN" "RT0402BRD0710KL"
+			(at 207.01 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 207.01 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -17702,6 +18274,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 196.85 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e9d82198-dddb-480d-ad82-926e9659edd1")
 		)
@@ -17803,6 +18386,17 @@
 			)
 		)
 		(property "MPN" "CC0402KRX7R9BB102"
+			(at 97.79 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 97.79 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -18161,6 +18755,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 100.33 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "60a24753-e053-406f-a213-e3ef365d7b2b")
 		)
@@ -18266,6 +18871,17 @@
 			)
 		)
 		(property "MPN" "1206B475K500NT"
+			(at 217.17 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 217.17 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -18427,6 +19043,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 138.43 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 138.43 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -18706,6 +19333,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 205.74 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3692703a-6c5a-40bf-91d0-97d2ef42140d")
 		)
@@ -18975,6 +19613,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 109.22 20.32 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "dc543dea-748d-4ec8-8b40-cd6863f9f116")
 		)
@@ -19058,6 +19707,17 @@
 				)
 			)
 		)
+		(property "FT Position Offset" ""
+			(at 232.41 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "37f9ce09-cb56-46af-a41d-e75ca708af1d")
 		)
@@ -19127,6 +19787,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 208.28 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
 			(at 208.28 162.56 0)
 			(hide yes)
 			(show_name no)
