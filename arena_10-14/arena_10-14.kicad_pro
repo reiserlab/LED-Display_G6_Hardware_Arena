@@ -282,7 +282,36 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "footprint_filter|571500|1841500|36293021-c3c9-4183-a1e9-34c6635f7313|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "footprint_filter|698500|1841500|54495007-9b3e-4fbb-ba88-2ce8e7313a07|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "ground_pin_not_ground|1498600|1041400|950f7e46-b000-41bd-b979-4e2e15df59f8|00000000-0000-0000-0000-000000000000|/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a/99b23945-bf5e-4258-911a-615fb36d87be|/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a/99b23945-bf5e-4258-911a-615fb36d87be|",
+        "VSS is expected to GND, not -15V"
+      ],
+      [
+        "ground_pin_not_ground|1498600|1041400|950f7e46-b000-41bd-b979-4e2e15df59f8|00000000-0000-0000-0000-000000000000|/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a/a51c8814-8a36-4ac2-aed2-74340a97ff4e|/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a/a51c8814-8a36-4ac2-aed2-74340a97ff4e|",
+        "VSS is expected to GND, not -15V"
+      ],
+      [
+        "lib_symbol_mismatch|635000|1612900|4f81b24d-cf7d-4bbd-8979-6687e2d5770f|00000000-0000-0000-0000-000000000000|||",
+        "Use symbol with GND"
+      ],
+      [
+        "lib_symbol_mismatch|889000|1485900|fecf475a-089c-4a10-80ae-137658f6f1d2|00000000-0000-0000-0000-000000000000|||",
+        "Teensy connector OK"
+      ],
+      [
+        "lib_symbol_mismatch|965200|1473200|30bb7bc2-36cb-4880-8381-66ca331fa7d9|00000000-0000-0000-0000-000000000000|||",
+        "Teensy connector OK"
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -804,7 +833,9 @@
       ],
       "PMON": [
         "PG",
-        "IMON"
+        "IMON",
+        "VMON",
+        "INT_N"
       ],
       "RNG": [
         "A1_PM5V",
@@ -894,7 +925,7 @@
         "uuid": "056666d2-2c8f-491c-bcad-db3c517779a8"
       }
     ],
-    "used_designators": "#FLG1-9,#PWR1-575,C1-176,D1-9,F1-24,FID1-6,H1-13,J1-37,JP1-3,L1,P1-12,Q2-3,R1-256,R258-265,R276,SW1-2,TP1-17,U1-135",
+    "used_designators": "#FLG1-9,#PWR1-578,C1-178,D1-9,F1-24,FID1-6,H1-13,J1-37,JP1-3,L1,P1-12,Q2-3,R1-256,R258-268,R276,SW1-2,TP1-17,U1-135",
     "variants": []
   },
   "sheets": [

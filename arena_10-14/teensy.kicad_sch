@@ -4961,7 +4961,7 @@
 	)
 	(text "Power Monitoring Signals"
 		(exclude_from_sim no)
-		(at 167.386 153.162 0)
+		(at 167.64 148.844 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -5192,6 +5192,15 @@
 		(uuid "3d52697b-880a-4cfe-b465-f2ad2e8d112e")
 	)
 	(bus_entry
+		(at 170.18 157.48)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e953a1d-6a79-4ceb-a0bb-6b9dc3b4eba4")
+	)
+	(bus_entry
 		(at 248.92 158.75)
 		(size 2.54 2.54)
 		(stroke
@@ -5363,6 +5372,15 @@
 		(uuid "b05ce566-e534-4cb5-845b-e603688fbca7")
 	)
 	(bus_entry
+		(at 170.18 154.94)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b07285ab-8c28-46ae-8fb5-c864c811b788")
+	)
+	(bus_entry
 		(at 245.11 91.44)
 		(size 2.54 2.54)
 		(stroke
@@ -5462,6 +5480,16 @@
 			(type default)
 		)
 		(uuid "011f2957-3b29-4e5d-a9cf-6b4b4ad57b57")
+	)
+	(bus
+		(pts
+			(xy 172.72 157.48) (xy 172.72 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01838150-a312-4d1d-bd0e-b81583ab4bbb")
 	)
 	(wire
 		(pts
@@ -6192,16 +6220,6 @@
 			(type default)
 		)
 		(uuid "4170865a-ba37-4505-a68e-c9fc8b2c31b8")
-	)
-	(bus
-		(pts
-			(xy 172.72 162.56) (xy 172.72 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44c2dadb-8b71-4e65-be64-e845ed81a224")
 	)
 	(wire
 		(pts
@@ -6943,6 +6961,16 @@
 		)
 		(uuid "8fd06597-d32e-46eb-aeea-dc811789df20")
 	)
+	(wire
+		(pts
+			(xy 104.14 78.74) (xy 121.92 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9112663d-72c6-43a0-9178-bb88e70a8038")
+	)
 	(bus
 		(pts
 			(xy 247.65 35.56) (xy 247.65 40.64)
@@ -6992,6 +7020,16 @@
 			(type default)
 		)
 		(uuid "98340711-86b6-40e1-ab3b-3f933c29061c")
+	)
+	(wire
+		(pts
+			(xy 152.4 157.48) (xy 170.18 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99b8a361-b8e3-4478-8162-35bb08b15ccb")
 	)
 	(wire
 		(pts
@@ -7693,6 +7731,16 @@
 		)
 		(uuid "edb874a9-895e-4564-95eb-987cbacdb58a")
 	)
+	(wire
+		(pts
+			(xy 152.4 154.94) (xy 170.18 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f06686ed-31bd-4d65-826b-c405b88dcad1")
+	)
 	(polyline
 		(pts
 			(xy 224.79 17.78) (xy 224.79 22.86)
@@ -7702,6 +7750,16 @@
 			(type default)
 		)
 		(uuid "f093b965-3610-46e1-90d9-7c63fd18cda2")
+	)
+	(wire
+		(pts
+			(xy 104.14 88.9) (xy 121.92 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f21f38f7-b495-47b0-b0ac-a85a7366f10a")
 	)
 	(wire
 		(pts
@@ -8173,6 +8231,16 @@
 		)
 		(uuid "4df39c63-0612-4425-82d8-f2fede6c7448")
 	)
+	(label "PMON.INT_N"
+		(at 121.92 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4ff08c29-8ac1-4dcb-b1a1-75552b38cafc")
+	)
 	(label "ETH_T+"
 		(at 38.1 143.51 0)
 		(effects
@@ -8252,6 +8320,16 @@
 			(justify left bottom)
 		)
 		(uuid "5cb129b1-30c6-48ab-baef-2eec54e6bbb2")
+	)
+	(label "PMON.VMON"
+		(at 121.92 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5cc47143-0032-4889-8351-04fc59464ce2")
 	)
 	(label "RNG.A1_PM10V"
 		(at 256.54 125.73 180)
@@ -8643,6 +8721,16 @@
 		)
 		(uuid "c631640b-c800-4481-892a-0a7d90b339bf")
 	)
+	(label "PMON.INT_N"
+		(at 152.4 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca9c1af0-948d-4135-bb62-44d840f719e3")
+	)
 	(label "TNY.CS_13"
 		(at 21.59 88.9 0)
 		(effects
@@ -8833,6 +8921,16 @@
 		)
 		(uuid "fc43276c-9ecf-4261-9623-ee1a3bf16376")
 	)
+	(label "PMON.VMON"
+		(at 152.4 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fda379a1-8df2-4657-a4fa-10ba38459c73")
+	)
 	(label "DIO2_DIR"
 		(at 251.46 115.57 180)
 		(effects
@@ -8964,6 +9062,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25105"
+			(at 123.19 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 123.19 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
 			(at 123.19 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -9153,6 +9273,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 36.83 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 36.83 45.72 90)
 			(hide yes)
@@ -9325,6 +9467,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25744"
+			(at 231.14 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 231.14 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
 			(at 231.14 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -9518,6 +9682,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Ckmtw"
+			(at 160.02 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B-2100S02P-A110"
+			(at 160.02 24.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Rotation Offset" "90"
 			(at 160.02 24.13 90)
 			(hide yes)
@@ -9620,6 +9806,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25105"
+			(at 36.83 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
 			(at 36.83 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -9799,6 +10007,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25105"
+			(at 36.83 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
 			(at 36.83 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -10055,6 +10285,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25105"
+			(at 36.83 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
 			(at 36.83 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -10368,6 +10620,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 123.19 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 123.19 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 123.19 50.8 90)
 			(hide yes)
@@ -10473,6 +10747,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Hong Cheng"
+			(at 96.52 145.288 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HC-PM254-8.5H-1x24PZ"
+			(at 96.52 145.288 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 96.52 147.32 90)
 			(hide yes)
@@ -10561,6 +10857,28 @@
 			)
 		)
 		(property "LCSC Part #" "C1525"
+			(at 31.75 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 31.75 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 31.75 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -10799,6 +11117,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 123.19 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 123.19 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 123.19 48.26 90)
 			(hide yes)
@@ -10968,6 +11308,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25105"
+			(at 36.83 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
 			(at 36.83 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -11159,6 +11521,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "WIZNET"
+			(at 63.5 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "J1B1211CCD"
+			(at 63.5 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 63.5 161.29 0)
 			(hide yes)
@@ -11296,7 +11680,7 @@
 				)
 			)
 		)
-		(property "MPN" "SM04B-SRSS-TB"
+		(property "MPN" "1.0T-4P"
 			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11308,6 +11692,17 @@
 			)
 		)
 		(property "LCSC Part #" "C145956"
+			(at 129.54 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "BOOMELE"
 			(at 129.54 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11422,6 +11817,28 @@
 			)
 		)
 		(property "LCSC Part #" "C124375"
+			(at 156.21 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Ckmtw"
+			(at 156.21 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B-2100S02P-A110"
 			(at 156.21 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -11622,6 +12039,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 36.83 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 36.83 60.96 90)
 			(hide yes)
@@ -11713,6 +12152,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25105"
+			(at 36.83 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
 			(at 36.83 55.88 90)
 			(hide yes)
 			(show_name no)
@@ -11828,6 +12289,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 208.28 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 208.28 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 208.28 163.83 0)
 			(hide yes)
@@ -11930,6 +12413,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 123.19 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 123.19 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 123.19 71.12 90)
 			(hide yes)
@@ -12021,6 +12526,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25105"
+			(at 36.83 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
 			(at 36.83 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -12493,6 +13020,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 156.21 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 156.21 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 156.21 121.92 90)
 			(hide yes)
@@ -12584,6 +13133,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25105"
+			(at 36.83 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
 			(at 36.83 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -12695,6 +13266,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 36.83 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 36.83 50.8 90)
 			(hide yes)
@@ -12796,6 +13389,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 36.83 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 36.83 83.82 90)
 			(hide yes)
@@ -12887,6 +13502,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25105"
+			(at 36.83 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
 			(at 36.83 58.42 90)
 			(hide yes)
 			(show_name no)
@@ -13080,6 +13717,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 215.9 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 215.9 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 215.9 160.02 0)
 			(hide yes)
@@ -13253,6 +13912,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25744"
+			(at 223.52 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 223.52 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
 			(at 223.52 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -13442,6 +14123,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 123.19 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 123.19 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 123.19 96.52 90)
 			(hide yes)
@@ -13621,6 +14324,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 36.83 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 36.83 91.44 90)
 			(hide yes)
@@ -13712,6 +14437,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25105"
+			(at 36.83 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
 			(at 36.83 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -14304,6 +15051,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 36.83 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 36.83 78.74 90)
 			(hide yes)
@@ -14483,6 +15252,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 36.83 88.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 36.83 88.9 90)
 			(hide yes)
@@ -14574,6 +15365,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25105"
+			(at 36.83 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
 			(at 36.83 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -14877,6 +15690,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25105"
+			(at 36.83 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
 			(at 36.83 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -15315,6 +16150,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Hong Cheng"
+			(at 88.9 146.812 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HC-PM254-8.5H-1x24PZ"
+			(at 88.9 146.812 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "FT Position Offset" ""
 			(at 88.9 148.59 90)
 			(hide yes)
@@ -15400,6 +16257,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25105"
+			(at 36.83 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
 			(at 36.83 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -15501,6 +16380,28 @@
 			)
 		)
 		(property "LCSC Part #" "C25105"
+			(at 36.83 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 36.83 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
 			(at 36.83 40.64 90)
 			(hide yes)
 			(show_name no)
