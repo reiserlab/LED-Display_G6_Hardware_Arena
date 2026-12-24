@@ -602,6 +602,14 @@
       {
         "netclass": "Power",
         "pattern": "+3.3V_SPI"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+15V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "-15V"
       }
     ]
   },
