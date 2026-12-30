@@ -6000,7 +6000,7 @@
 	)
 	(text "Connection PCB top"
 		(exclude_from_sim no)
-		(at 249.682 134.366 0)
+		(at 255.524 134.112 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7009,7 +7009,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 148.59) (xy 208.28 146.05)
+			(xy 203.2 148.59) (xy 203.2 146.05)
 		)
 		(stroke
 			(width 0)
@@ -7119,7 +7119,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 142.24) (xy 246.38 140.97)
+			(xy 251.46 142.24) (xy 251.46 140.97)
 		)
 		(stroke
 			(width 0)
@@ -7189,7 +7189,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 144.78) (xy 246.38 144.78)
+			(xy 254 144.78) (xy 251.46 144.78)
 		)
 		(stroke
 			(width 0)
@@ -7239,7 +7239,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 148.59) (xy 232.41 146.05)
+			(xy 227.33 148.59) (xy 227.33 146.05)
 		)
 		(stroke
 			(width 0)
@@ -7289,7 +7289,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 142.24) (xy 246.38 142.24)
+			(xy 254 142.24) (xy 251.46 142.24)
 		)
 		(stroke
 			(width 0)
@@ -7299,7 +7299,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 162.56) (xy 232.41 165.1)
+			(xy 227.33 162.56) (xy 227.33 165.1)
 		)
 		(stroke
 			(width 0)
@@ -7699,7 +7699,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 148.59) (xy 196.85 146.05)
+			(xy 191.77 148.59) (xy 191.77 146.05)
 		)
 		(stroke
 			(width 0)
@@ -7789,7 +7789,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 162.56) (xy 220.98 165.1)
+			(xy 215.9 162.56) (xy 215.9 165.1)
 		)
 		(stroke
 			(width 0)
@@ -7859,7 +7859,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 144.78) (xy 246.38 146.05)
+			(xy 251.46 144.78) (xy 251.46 146.05)
 		)
 		(stroke
 			(width 0)
@@ -7956,6 +7956,16 @@
 			(type default)
 		)
 		(uuid "a25d8506-888d-4ae5-af0c-dba78b27a6bc")
+	)
+	(wire
+		(pts
+			(xy 237.49 146.05) (xy 237.49 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a41bb162-907d-4f66-8e70-bc387c604595")
 	)
 	(wire
 		(pts
@@ -8159,7 +8169,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 162.56) (xy 196.85 165.1)
+			(xy 191.77 162.56) (xy 191.77 165.1)
 		)
 		(stroke
 			(width 0)
@@ -8299,7 +8309,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 148.59) (xy 220.98 146.05)
+			(xy 215.9 148.59) (xy 215.9 146.05)
 		)
 		(stroke
 			(width 0)
@@ -8319,7 +8329,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 162.56) (xy 208.28 165.1)
+			(xy 203.2 162.56) (xy 203.2 165.1)
 		)
 		(stroke
 			(width 0)
@@ -8626,6 +8636,16 @@
 			(type default)
 		)
 		(uuid "fef4dbcf-dc72-47d3-99f2-b53874a17f85")
+	)
+	(wire
+		(pts
+			(xy 237.49 161.29) (xy 237.49 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff22b9ee-a9bf-45b9-93e5-c6345da1fc4d")
 	)
 	(wire
 		(pts
@@ -9645,7 +9665,7 @@
 	(symbol
 		(lib_name "GND_2")
 		(lib_id "power:GND")
-		(at 196.85 165.1 0)
+		(at 191.77 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9655,7 +9675,7 @@
 		(dnp no)
 		(uuid "1f720f81-c450-4a67-b344-1bbac6e03178")
 		(property "Reference" "#PWR0521"
-			(at 196.85 171.45 0)
+			(at 191.77 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9666,7 +9686,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 196.85 168.91 0)
+			(at 191.77 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9676,7 +9696,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.85 165.1 0)
+			(at 191.77 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9687,7 +9707,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 165.1 0)
+			(at 191.77 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9698,7 +9718,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 196.85 165.1 0)
+			(at 191.77 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9961,7 +9981,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 220.98 148.59 0)
+		(at 215.9 148.59 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -9973,7 +9993,7 @@
 		(fields_autoplaced yes)
 		(uuid "2732be25-25bd-4061-93fc-725fbe4ccfbc")
 		(property "Reference" "TP11"
-			(at 218.44 150.6219 0)
+			(at 213.36 150.6219 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9984,7 +10004,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 218.44 153.1619 0)
+			(at 213.36 153.1619 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9995,7 +10015,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 226.06 148.59 0)
+			(at 220.98 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10006,7 +10026,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 148.59 0)
+			(at 220.98 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10017,7 +10037,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 220.98 148.59 0)
+			(at 215.9 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10028,7 +10048,7 @@
 			)
 		)
 		(property "FT Position Offset" ""
-			(at 220.98 148.59 0)
+			(at 215.9 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10167,7 +10187,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 208.28 148.59 0)
+		(at 203.2 148.59 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -10179,7 +10199,7 @@
 		(fields_autoplaced yes)
 		(uuid "2adbdd44-2621-477c-aa1b-e2f0ca02100e")
 		(property "Reference" "TP10"
-			(at 205.74 150.6219 0)
+			(at 200.66 150.6219 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10190,7 +10210,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 205.74 153.1619 0)
+			(at 200.66 153.1619 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10201,7 +10221,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 213.36 148.59 0)
+			(at 208.28 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10212,7 +10232,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 148.59 0)
+			(at 208.28 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10223,7 +10243,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 208.28 148.59 0)
+			(at 203.2 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10234,7 +10254,7 @@
 			)
 		)
 		(property "FT Position Offset" ""
-			(at 208.28 148.59 0)
+			(at 203.2 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10509,7 +10529,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 196.85 162.56 0)
+		(at 191.77 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10520,7 +10540,7 @@
 		(fields_autoplaced yes)
 		(uuid "34c8aff2-4262-44e3-9231-e35750765578")
 		(property "Reference" "TP13"
-			(at 199.39 157.9879 0)
+			(at 194.31 157.9879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10531,7 +10551,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 199.39 160.5279 0)
+			(at 194.31 160.5279 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10542,7 +10562,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 201.93 162.56 0)
+			(at 196.85 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10553,7 +10573,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 162.56 0)
+			(at 196.85 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10564,7 +10584,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 196.85 162.56 0)
+			(at 191.77 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10575,7 +10595,7 @@
 			)
 		)
 		(property "FT Position Offset" ""
-			(at 196.85 162.56 0)
+			(at 191.77 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11006,7 +11026,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 254 144.78 0)
+		(at 259.08 144.78 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -11018,7 +11038,7 @@
 		(fields_autoplaced yes)
 		(uuid "3d12c2d0-9cb3-441e-9c51-00d3b1f95b5f")
 		(property "Reference" "J5"
-			(at 256.54 144.7801 0)
+			(at 261.62 144.7801 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11029,7 +11049,7 @@
 			)
 		)
 		(property "Value" "XT30"
-			(at 256.54 142.2401 0)
+			(at 261.62 142.2401 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11040,7 +11060,7 @@
 			)
 		)
 		(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical"
-			(at 254 144.78 0)
+			(at 259.08 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11051,7 +11071,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 254 144.78 0)
+			(at 259.08 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11062,7 +11082,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 254 144.78 0)
+			(at 259.08 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11073,7 +11093,7 @@
 			)
 		)
 		(property "LCSC Part #" "C108769"
-			(at 254 144.78 0)
+			(at 259.08 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11084,7 +11104,7 @@
 			)
 		)
 		(property "Manufacturer" "Changzhou Amass Elec"
-			(at 254 144.78 0)
+			(at 259.08 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11095,7 +11115,7 @@
 			)
 		)
 		(property "MPN" "XT30UPB-F30.G.Y"
-			(at 254 144.78 0)
+			(at 259.08 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11106,7 +11126,7 @@
 			)
 		)
 		(property "FT Position Offset" ""
-			(at 254 144.78 0)
+			(at 259.08 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11213,7 +11233,7 @@
 	(symbol
 		(lib_name "+5V_2")
 		(lib_id "power:+5V")
-		(at 232.41 146.05 0)
+		(at 227.33 146.05 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -11224,7 +11244,7 @@
 		(dnp no)
 		(uuid "46c23518-949c-483b-9fbb-b3fc9bc04026")
 		(property "Reference" "#PWR0526"
-			(at 232.41 149.86 0)
+			(at 227.33 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11235,7 +11255,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 232.41 142.494 0)
+			(at 227.33 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11245,7 +11265,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 232.41 146.05 0)
+			(at 227.33 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11256,7 +11276,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 146.05 0)
+			(at 227.33 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11267,7 +11287,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 232.41 146.05 0)
+			(at 227.33 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11284,6 +11304,97 @@
 			(project "arena_10-14"
 				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/f8e525f6-92ff-481c-b9d6-983b91f2917d"
 					(reference "#PWR0526")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 237.49 148.59 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "4709e276-d3c0-40da-be27-0b33ec531061")
+		(property "Reference" "TP18"
+			(at 234.95 150.6219 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 234.95 153.1619 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 242.57 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 242.57 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 237.49 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
+			(at 237.49 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c6ef8c4c-058c-40c8-8cf3-15e19881ec47")
+		)
+		(instances
+			(project "arena_10-14"
+				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/f8e525f6-92ff-481c-b9d6-983b91f2917d"
+					(reference "TP18")
 					(unit 1)
 				)
 			)
@@ -12601,9 +12712,8 @@
 		)
 	)
 	(symbol
-		(lib_name "GND_2")
-		(lib_id "power:GND")
-		(at 220.98 165.1 0)
+		(lib_id "arena_power:+3.3V_SPI")
+		(at 237.49 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12611,9 +12721,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "6d8679c3-5faf-467e-b97d-5a0f0c8f6259")
-		(property "Reference" "#PWR0525"
-			(at 220.98 171.45 0)
+		(fields_autoplaced yes)
+		(uuid "6c7cfb09-3801-4dcc-8e9c-b343e3da6ead")
+		(property "Reference" "#PWR0578"
+			(at 237.49 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12623,8 +12734,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 220.98 168.91 0)
+		(property "Value" "+3.3V_SPI"
+			(at 237.49 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12634,7 +12745,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 165.1 0)
+			(at 237.49 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12645,7 +12756,85 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 165.1 0)
+			(at 237.49 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V_SPI\""
+			(at 237.49 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e2bd9d2c-da87-4d0f-9676-76744f29464f")
+		)
+		(instances
+			(project "arena_10-14"
+				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/f8e525f6-92ff-481c-b9d6-983b91f2917d"
+					(reference "#PWR0578")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "GND_2")
+		(lib_id "power:GND")
+		(at 215.9 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6d8679c3-5faf-467e-b97d-5a0f0c8f6259")
+		(property "Reference" "#PWR0525"
+			(at 215.9 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 215.9 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12656,7 +12845,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 220.98 165.1 0)
+			(at 215.9 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14295,7 +14484,7 @@
 	(symbol
 		(lib_name "+5V_2")
 		(lib_id "power:+5V")
-		(at 246.38 140.97 0)
+		(at 251.46 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14305,7 +14494,7 @@
 		(dnp no)
 		(uuid "842d1705-7ca9-405d-adf0-54f7646bfb0f")
 		(property "Reference" "#PWR0285"
-			(at 246.38 144.78 0)
+			(at 251.46 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14316,7 +14505,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 246.38 137.414 0)
+			(at 251.46 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14326,7 +14515,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 246.38 140.97 0)
+			(at 251.46 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14337,7 +14526,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 140.97 0)
+			(at 251.46 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14348,7 +14537,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 246.38 140.97 0)
+			(at 251.46 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14703,7 +14892,7 @@
 	(symbol
 		(lib_name "+5V_2")
 		(lib_id "power:+5V")
-		(at 220.98 146.05 0)
+		(at 215.9 146.05 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -14714,7 +14903,7 @@
 		(dnp no)
 		(uuid "87d303fc-7438-4246-b900-460564e4d654")
 		(property "Reference" "#PWR0524"
-			(at 220.98 149.86 0)
+			(at 215.9 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14725,7 +14914,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 220.98 142.494 0)
+			(at 215.9 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14735,7 +14924,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 220.98 146.05 0)
+			(at 215.9 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14746,7 +14935,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 146.05 0)
+			(at 215.9 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14757,7 +14946,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 220.98 146.05 0)
+			(at 215.9 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15497,7 +15686,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 232.41 162.56 0)
+		(at 227.33 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15508,7 +15697,7 @@
 		(fields_autoplaced yes)
 		(uuid "971a8e0c-2b26-4ff6-b0a2-03262e10b774")
 		(property "Reference" "TP17"
-			(at 234.95 157.9879 0)
+			(at 229.87 157.9879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15519,7 +15708,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 234.95 160.5279 0)
+			(at 229.87 160.5279 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15530,7 +15719,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 237.49 162.56 0)
+			(at 232.41 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15541,7 +15730,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 162.56 0)
+			(at 232.41 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15552,7 +15741,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 232.41 162.56 0)
+			(at 227.33 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15563,7 +15752,7 @@
 			)
 		)
 		(property "FT Position Offset" ""
-			(at 232.41 162.56 0)
+			(at 227.33 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15789,6 +15978,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 237.49 161.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "9f4fd58e-77d5-45fb-bd24-1eccabafeb03")
+		(property "Reference" "TP21"
+			(at 240.03 156.7179 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 240.03 159.2579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+			(at 242.57 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 242.57 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 237.49 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
+			(at 237.49 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1d3a6b08-98e5-4a17-81ff-71b0e2c77ab3")
+		)
+		(instances
+			(project "arena_10-14"
+				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/f8e525f6-92ff-481c-b9d6-983b91f2917d"
+					(reference "TP21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 254 74.93 0)
 		(unit 1)
@@ -15898,6 +16177,84 @@
 			(project "arena_10-14"
 				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/f8e525f6-92ff-481c-b9d6-983b91f2917d"
 					(reference "C177")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "GND_2")
+		(lib_id "power:GND")
+		(at 237.49 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a0901b6f-f61a-427b-aa1a-ba88f49dec38")
+		(property "Reference" "#PWR0579"
+			(at 237.49 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 237.49 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 237.49 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 237.49 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b2abb11b-8d0f-4471-ad4a-c8ab00c02119")
+		)
+		(instances
+			(project "arena_10-14"
+				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/f8e525f6-92ff-481c-b9d6-983b91f2917d"
+					(reference "#PWR0579")
 					(unit 1)
 				)
 			)
@@ -16314,7 +16671,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 220.98 162.56 0)
+		(at 215.9 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16325,7 +16682,7 @@
 		(fields_autoplaced yes)
 		(uuid "a78ec54d-ccd0-4c0d-805d-52a451ac7e14")
 		(property "Reference" "TP15"
-			(at 223.52 157.9879 0)
+			(at 218.44 157.9879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16336,7 +16693,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 223.52 160.5279 0)
+			(at 218.44 160.5279 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16347,7 +16704,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 226.06 162.56 0)
+			(at 220.98 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16358,7 +16715,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 162.56 0)
+			(at 220.98 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16369,7 +16726,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 220.98 162.56 0)
+			(at 215.9 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16380,7 +16737,7 @@
 			)
 		)
 		(property "FT Position Offset" ""
-			(at 220.98 162.56 0)
+			(at 215.9 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16405,7 +16762,7 @@
 	(symbol
 		(lib_name "+5V_2")
 		(lib_id "power:+5V")
-		(at 208.28 146.05 0)
+		(at 203.2 146.05 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -16416,7 +16773,7 @@
 		(dnp no)
 		(uuid "a97d1c0c-fd60-45ae-883e-9cacd26e0ccd")
 		(property "Reference" "#PWR0522"
-			(at 208.28 149.86 0)
+			(at 203.2 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16427,7 +16784,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 208.28 142.494 0)
+			(at 203.2 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16437,7 +16794,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 146.05 0)
+			(at 203.2 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16448,7 +16805,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 146.05 0)
+			(at 203.2 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16459,7 +16816,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 208.28 146.05 0)
+			(at 203.2 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16800,7 +17157,7 @@
 	(symbol
 		(lib_name "GND_2")
 		(lib_id "power:GND")
-		(at 208.28 165.1 0)
+		(at 203.2 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16810,7 +17167,7 @@
 		(dnp no)
 		(uuid "b34b5b26-3d0b-4ef5-a9cb-a7f7ebae8e38")
 		(property "Reference" "#PWR0523"
-			(at 208.28 171.45 0)
+			(at 203.2 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16821,7 +17178,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 208.28 168.91 0)
+			(at 203.2 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16831,7 +17188,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 208.28 165.1 0)
+			(at 203.2 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16842,7 +17199,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 208.28 165.1 0)
+			(at 203.2 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16853,7 +17210,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 208.28 165.1 0)
+			(at 203.2 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18855,7 +19212,7 @@
 	(symbol
 		(lib_name "+5V_2")
 		(lib_id "power:+5V")
-		(at 196.85 146.05 0)
+		(at 191.77 146.05 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -18866,7 +19223,7 @@
 		(dnp no)
 		(uuid "dd4b2522-d6d3-4665-b44b-f4db6e601104")
 		(property "Reference" "#PWR0283"
-			(at 196.85 149.86 0)
+			(at 191.77 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18877,7 +19234,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 196.85 142.494 0)
+			(at 191.77 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18887,7 +19244,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.85 146.05 0)
+			(at 191.77 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18898,7 +19255,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.85 146.05 0)
+			(at 191.77 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18909,7 +19266,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 196.85 146.05 0)
+			(at 191.77 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19090,7 +19447,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 196.85 148.59 0)
+		(at 191.77 148.59 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -19102,7 +19459,7 @@
 		(fields_autoplaced yes)
 		(uuid "e5b5c74d-7334-405a-adce-17ddf7824a37")
 		(property "Reference" "TP9"
-			(at 194.31 150.6219 0)
+			(at 189.23 150.6219 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19113,7 +19470,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 194.31 153.1619 0)
+			(at 189.23 153.1619 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19124,7 +19481,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 201.93 148.59 0)
+			(at 196.85 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19135,7 +19492,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 148.59 0)
+			(at 196.85 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19146,7 +19503,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 196.85 148.59 0)
+			(at 191.77 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19157,7 +19514,7 @@
 			)
 		)
 		(property "FT Position Offset" ""
-			(at 196.85 148.59 0)
+			(at 191.77 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19307,7 +19664,7 @@
 	(symbol
 		(lib_name "GND_2")
 		(lib_id "power:GND")
-		(at 232.41 165.1 0)
+		(at 227.33 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19317,7 +19674,7 @@
 		(dnp no)
 		(uuid "e862c554-9e26-4e7f-8900-8fea09332b4e")
 		(property "Reference" "#PWR0531"
-			(at 232.41 171.45 0)
+			(at 227.33 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19328,7 +19685,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 232.41 168.91 0)
+			(at 227.33 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19338,7 +19695,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 232.41 165.1 0)
+			(at 227.33 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19349,7 +19706,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 165.1 0)
+			(at 227.33 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19360,7 +19717,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 232.41 165.1 0)
+			(at 227.33 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19961,7 +20318,7 @@
 	(symbol
 		(lib_name "GND_2")
 		(lib_id "power:GND")
-		(at 246.38 146.05 0)
+		(at 251.46 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19971,7 +20328,7 @@
 		(dnp no)
 		(uuid "f2eeb0ab-3e86-445e-8488-f13080428161")
 		(property "Reference" "#PWR0467"
-			(at 246.38 152.4 0)
+			(at 251.46 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19982,7 +20339,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 246.38 149.86 0)
+			(at 251.46 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19992,7 +20349,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 246.38 146.05 0)
+			(at 251.46 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20003,7 +20360,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 146.05 0)
+			(at 251.46 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20014,7 +20371,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 246.38 146.05 0)
+			(at 251.46 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20523,7 +20880,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 232.41 148.59 0)
+		(at 227.33 148.59 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -20535,7 +20892,7 @@
 		(fields_autoplaced yes)
 		(uuid "fcc967f5-a104-4262-9bbd-a1e201ceea15")
 		(property "Reference" "TP16"
-			(at 229.87 150.6219 0)
+			(at 224.79 150.6219 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20546,7 +20903,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 229.87 153.1619 0)
+			(at 224.79 153.1619 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20557,7 +20914,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 237.49 148.59 0)
+			(at 232.41 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20568,7 +20925,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 148.59 0)
+			(at 232.41 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20579,7 +20936,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 232.41 148.59 0)
+			(at 227.33 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20590,7 +20947,7 @@
 			)
 		)
 		(property "FT Position Offset" ""
-			(at 232.41 148.59 0)
+			(at 227.33 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20614,7 +20971,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 208.28 162.56 0)
+		(at 203.2 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20625,7 +20982,7 @@
 		(fields_autoplaced yes)
 		(uuid "fd8b950c-20b1-4d20-9702-4a36f3bca5ae")
 		(property "Reference" "TP14"
-			(at 210.82 157.9879 0)
+			(at 205.74 157.9879 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20636,7 +20993,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 210.82 160.5279 0)
+			(at 205.74 160.5279 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20647,7 +21004,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 213.36 162.56 0)
+			(at 208.28 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20658,7 +21015,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 162.56 0)
+			(at 208.28 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20669,7 +21026,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 208.28 162.56 0)
+			(at 203.2 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20680,7 +21037,7 @@
 			)
 		)
 		(property "FT Position Offset" ""
-			(at 208.28 162.56 0)
+			(at 203.2 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
