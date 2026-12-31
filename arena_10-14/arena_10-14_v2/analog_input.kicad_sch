@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "G6 Teensy 10-14 Arena")
-		(date "2026-12-30")
-		(rev "v2.0")
+		(date "2026-12-31")
+		(rev "v2.0.1")
 		(company "Reiser Lab @ Janelia | HHMI")
 	)
 	(lib_symbols
@@ -3348,7 +3348,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "4.7k"
 			(at 73.66 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3391,7 +3391,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C11702"
+		(property "LCSC Part #" "C25900"
 			(at 73.66 144.78 90)
 			(hide yes)
 			(show_name no)

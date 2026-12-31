@@ -31,3 +31,14 @@ Background and open questions are in issue #26.
 | `*.pretty`, `*.kicad_sym` | Project-local footprint and symbol libraries |
 
 The Teensy 4.1 and the RB-0515D DC/DC converter (U82) are not part of the assembly BOM and are fitted by hand.
+
+### Bench assembly (v2)
+
+Hand steps after the assembled boards arrive from JLCPCB. They are not part of the order and change nothing in the files under `production/`.
+
+1. **Teensy: cut the VUSB-to-VIN trace.** The cut pads are on the underside of the Teensy 4.1. Afterwards the Teensy's USB port no longer powers it, and the board `+5V` is not connected to the USB cable of the host computer.
+2. **Fit the shunt on J3.** J3 connects the board `+5V` to the Teensy's VIN. With the trace cut, this is the Teensy's only supply. The pin header is assembled by JLCPCB; the shunt is not.
+3. **Solder U82** (RB-0515D), which supplies ±15 V to the analog section.
+4. **Plug in the Teensy.**
+
+**Never power the arena with J3 open.** The Teensy is then unpowered while the rest of the board is running, and powered parts drive into its unpowered pins.

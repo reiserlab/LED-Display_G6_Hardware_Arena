@@ -9,8 +9,8 @@
 	(paper "User" 381 381)
 	(title_block
 		(title "G6 10-14 Teensy Arena")
-		(date "2026-12-30")
-		(rev "v2.0")
+		(date "2026-12-31")
+		(rev "v2.0.1")
 		(company "Reiser Lab @ Janelia | HHMI")
 	)
 	(layers
@@ -102679,7 +102679,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "4.7k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "58d780b6-0d21-4b4f-ad3b-7972a38c5d9a")
@@ -102724,7 +102724,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C11702"
+		(property "LCSC Part #" "C25900"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -168806,7 +168806,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "4.7k"
 			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "90ce47b8-fc4d-4906-afeb-ad1d567e4f69")
@@ -168851,7 +168851,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C11702"
+		(property "LCSC Part #" "C25900"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -184555,7 +184555,7 @@
 		(descr "JST PH series connector, B2B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH vertical")
 		(property "Reference" "J35"
-			(at 1 -2.9 0)
+			(at 1 4.1 0)
 			(layer "F.SilkS")
 			(uuid "12eeb8d6-87a8-49dc-a24e-68c0d20cc536")
 			(effects
@@ -188466,6 +188466,30 @@
 		(layer "User.4")
 		(uuid "49968ebf-f732-4541-a7fd-052d74e74e2c")
 	)
+	(gr_text "(output only)"
+		(at 86.56 305 0)
+		(layer "F.SilkS")
+		(uuid "af19716a-0ced-41e8-8301-db7b03e9d520")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "(output only)"
+		(at 322.13 243.23 90)
+		(layer "F.SilkS")
+		(uuid "17a8e27b-d51e-4e51-ac1f-f50179a73517")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "Inner Diameter: 200mm"
 		(at 232.247892 123.288178 0)
 		(layer "F.SilkS")
@@ -188478,7 +188502,7 @@
 		)
 	)
 	(gr_text "DIO 2 \n→ EINT"
-		(at 78.59 214.83 0)
+		(at 84.26 207.36 90)
 		(layer "F.SilkS")
 		(uuid "ff8f60d8-892b-4893-b5b1-40c23833410e")
 		(effects
@@ -188502,7 +188526,7 @@
 		)
 	)
 	(gr_text "5V → Top"
-		(at 322.48 242.83 90)
+		(at 320.5 243.72 90)
 		(layer "F.SilkS")
 		(uuid "2a64ea7f-96b9-478b-a395-4c099b24af06")
 		(effects
@@ -188592,7 +188616,7 @@
 		)
 	)
 	(gr_text "5V"
-		(at 78.8 308.9 0)
+		(at 84.62 305 0)
 		(layer "F.SilkS")
 		(uuid "5b765733-4e86-4b5f-aaa0-c0fd5755242a")
 		(effects
@@ -188720,6 +188744,30 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "(output only)"
+		(at 87.63 305 0)
+		(layer "B.SilkS")
+		(uuid "73b023dd-8a72-4c3c-93eb-c62fbc1e5e05")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "(output only)"
+		(at 322.11 233.327335 90)
+		(layer "B.SilkS")
+		(uuid "a62f63d5-f93f-46e6-afb2-fcfacce51dcd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(gr_text "Range set in software:\n±10V (default), ±5V, 0…5V"
 		(at 79.98 147.57 270)
 		(layer "B.SilkS")
@@ -188792,7 +188840,7 @@
 		)
 	)
 	(gr_text "5V → Top"
-		(at 322.53 242.85 90)
+		(at 320.5 243.57 90)
 		(layer "B.SilkS")
 		(uuid "2cee930b-cce7-48d3-8472-963d527b3f71")
 		(effects
@@ -188842,10 +188890,10 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "5V"
-		(at 78.8 308.9 0)
+	(gr_text "+"
+		(at 82.2 308.9 0)
 		(layer "B.SilkS")
-		(uuid "49f2805d-7ea2-4b7d-956a-5b16a803b2c8")
+		(uuid "38aa82e6-2dac-4df3-9543-3ce620503b87")
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -188855,10 +188903,10 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "+"
-		(at 82.2 308.9 0)
+	(gr_text "5V"
+		(at 89.16 305 0)
 		(layer "B.SilkS")
-		(uuid "38aa82e6-2dac-4df3-9543-3ce620503b87")
+		(uuid "49f2805d-7ea2-4b7d-956a-5b16a803b2c8")
 		(effects
 			(font
 				(size 1.5 1.5)

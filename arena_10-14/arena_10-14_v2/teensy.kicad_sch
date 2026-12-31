@@ -6,8 +6,8 @@
 	(paper "USLetter")
 	(title_block
 		(title "G6 Teensy 10-14 Arena")
-		(date "2026-12-30")
-		(rev "v2.0")
+		(date "2026-12-31")
+		(rev "v2.0.1")
 		(company "Reiser Lab @ Janelia | HHMI")
 	)
 	(lib_symbols
@@ -4916,7 +4916,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Optional jumper to\npower teensy from board +5V."
+	(text "Required jumper: powers the\nTeensy from board +5V."
 		(exclude_from_sim no)
 		(at 161.036 19.05 0)
 		(effects

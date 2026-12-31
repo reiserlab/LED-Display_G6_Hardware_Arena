@@ -6,8 +6,8 @@
 	(paper "USLedger")
 	(title_block
 		(title "G6 Teensy 10-14 Arena")
-		(date "2026-12-30")
-		(rev "v2.0")
+		(date "2026-12-31")
+		(rev "v2.0.1")
 		(company "Reiser Lab @ Janelia | HHMI")
 	)
 	(lib_symbols)
