@@ -159313,7 +159313,7 @@
 			(uuid "7cbed7c7-6b41-4fa4-9713-1aedee2bd412")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/TPS25982.pretty/RGE0024M.stp"
+		(model "${KIPRJMOD}/TPS25982_custom.pretty/RGE0024M.stp"
 			(offset
 				(xyz 0 0 0)
 			)
