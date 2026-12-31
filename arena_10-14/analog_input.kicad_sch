@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "G6 Teensy 10-14 Arena")
-		(date "2026-12-22")
+		(date "2026-12-30")
 		(rev "v2.0")
 		(company "Reiser Lab @ Janelia | HHMI")
 	)
