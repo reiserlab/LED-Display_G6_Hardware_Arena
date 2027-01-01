@@ -4192,7 +4192,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C852589"
+		(property "LCSC Part #" "C2693050"
 			(at 118.11 58.42 90)
 			(hide yes)
 			(show_name no)
@@ -4203,7 +4203,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "RESI"
 			(at 118.11 58.42 90)
 			(hide yes)
 			(show_name no)
@@ -4214,7 +4214,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0402BRD0719K6L"
+		(property "MPN" "PTFR0402B19K6N9"
 			(at 118.11 58.42 90)
 			(hide yes)
 			(show_name no)
@@ -5053,88 +5053,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 175.26 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f55cdf67-1b27-4b1d-8571-7bb7383b1d18")
-		(property "Reference" "#PWR0600"
-			(at 175.26 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 175.26 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 175.26 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 175.26 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "76b448b5-34aa-418c-b7b3-70139d29d29f")
-		)
-		(instances
-			(project "arena_10-14"
-				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a/99b23945-bf5e-4258-911a-615fb36d87be"
-					(reference "#PWR0600")
-					(unit 1)
-				)
-				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a/a51c8814-8a36-4ac2-aed2-74340a97ff4e"
-					(reference "#PWR0601")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 158.75 77.47 0)
 		(unit 1)
@@ -5215,5 +5133,16 @@
 				)
 			)
 		)
+	)
+	(hierarchical_label "5V_REF"
+		(shape input)
+		(at 175.26 63.5 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "522c7496-e34b-44a7-ae29-e33ce219a81a")
 	)
 )

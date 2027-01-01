@@ -13,7 +13,7 @@ Ordered at JLCPCB on 2026-10-26 (order W2026102707077816, 5 boards). Two boards 
 
 ### What changed in v2
 
-- **Power input:** USB-C (FUSB302 PD controller) replaces the barrel jack. A TPS25982 eFuse limits the board to about 5.5 A and switches off above about 5.5 V input.
+- **Power input:** USB-C (FUSB302 PD controller) replaces the barrel jack. A TPS25982 eFuse limits the board to about 5.5 A. It switches off when the input is above about 5.49 V or below about 4.1 V, and on again above about 4.5 V, so the supply and cable must hold 5 V under load. Tested with a 5 V / 5 A USB-C supply.
 - **Panel logic supply:** separate 3.3 V regulator (AP2114H) for the SPI buffers; JP2 can switch them back to the Teensy's 3.3 V.
 - **Analog inputs:** range is set in software through an I2C port expander: ±10 V (power-up default), ±5 V or 0–5 V. v1 is fixed at ±10 V.
 - **Analog output:** the DAC runs from a 5 V reference (JP1 selects +5V instead) behind an I2C level shifter.
@@ -27,8 +27,8 @@ Background and open questions are in issue #26.
 Cost reduction for the JLCPCB assembly (issue #26). The board does the same as v2.0; parts were swapped for cheaper or JLCPCB basic parts, and the BOM went from 68 to 66 lines.
 
 - **10 V reference (U84):** REF5010 replaces REF102. It needs a 10 µF output capacitor (C178) and, because it is limited to 18 V, a 1 k series resistor (R277) in its +15 V supply. C97 is removed.
-- **Analog range switches (U120, U121):** DG412DQ replaces TMUX7212. Its logic supply pin is fed from +5V through 1 k and 100 nF (R278 and C179, R279 and C180). The switch resistance is about 25 Ω instead of 2 Ω, which shifts the gain of the ±5 V and ±10 V ranges by about 0.1 % (2 to 3 counts at 12 bit). The 0–5 V range is not affected.
-- **CIPO pull-ups:** the ten 5 k resistors (R198 … R236) are now 4.7 k.
+- **Analog range switches (U120, U121):** DG412DQ replaces TMUX7212. Its logic supply pin is fed from the 5 V reference U2 through 1 k and 100 nF (R278 and C179, R279 and C180). U2 runs from +15V, so the pin can never be above the switch's positive supply. The switch resistance is about 25 Ω instead of 2 Ω, which shifts the gain of the ±5 V and ±10 V ranges by about 0.1 % (2 to 3 counts at 12 bit). The 0–5 V range is not affected.
+- **Output-enable pull-ups of the CIPO drivers:** the ten 5 k resistors (R198 … R236) are now 4.7 k.
 - **Blanking capacitor (C145):** 2.2 nF X7R instead of C0G.
 - **Same value, different part number:** the fourteen 10 µF 1206 capacitors, C143, C144, C151, R231, R232, the 5 V reference U2, and D6 (SS34 instead of B340A).
 

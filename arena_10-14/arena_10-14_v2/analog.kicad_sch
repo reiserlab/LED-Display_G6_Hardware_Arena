@@ -14498,6 +14498,16 @@
 				(justify left)
 			)
 		)
+		(pin "5V_REF" input
+			(at 245.11 104.14 0)
+			(uuid "4c3e1b41-7c8e-4cb9-b7ec-9d39dea437fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "arena_10-14"
 				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a"
@@ -14592,6 +14602,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "5V_REF" input
+			(at 245.11 86.36 0)
+			(uuid "bfb8e082-3a84-49ae-bdd5-358755e00bb6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -14793,5 +14813,71 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 245.11 104.14) (xy 254 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a21e0cc4-42a9-45b6-ab8b-769cfa19af60")
+	)
+	(label "5V_REF"
+		(at 254 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3cb1c029-7130-4c35-9c7d-d0e0a7de90ff")
+	)
+	(wire
+		(pts
+			(xy 245.11 86.36) (xy 254 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6ff3b40-c0df-4ade-8b9c-5c5d9af6ebc0")
+	)
+	(label "5V_REF"
+		(at 254 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1e28ca5d-80e1-4a46-87de-4090cfa3412f")
+	)
+	(wire
+		(pts
+			(xy 213.36 146.05) (xy 223.52 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99704e90-bfb9-454c-b733-c9be1cdf7cf9")
+	)
+	(label "5V_REF"
+		(at 213.36 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db1e68d7-7fc6-4ee9-aee4-4dd177ada9fc")
+	)
+	(junction
+		(at 223.52 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "672eb1ab-22a0-48f2-acb0-cd8991f275d1")
 	)
 )

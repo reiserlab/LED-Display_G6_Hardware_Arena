@@ -776,21 +776,6 @@
       "size_bytes": 1678649,
       "verification": "likely"
     },
-    "C81460": {
-      "file": "C81460_10V_±10mV_Precision_Voltage_Reference_SO-8.pdf",
-      "manufacturer": "",
-      "description": "10V ±10mV Precision Voltage Reference, SO-8",
-      "value": "REF102AU",
-      "datasheet_url": "http://www.ti.com/lit/ds/symlink/ref02.pdf",
-      "downloaded_date": "2026-08-17T22:12:00.081514+00:00",
-      "source": "schematic",
-      "status": "ok",
-      "references": [
-        "U84"
-      ],
-      "size_bytes": 520976,
-      "verification": "likely"
-    },
     "C144198": {
       "file": "C144198_12-bit_Digital-to-Analog_Converter_integrated_EEPROM_I2C_interface_SOT-23-6.pdf",
       "manufacturer": "",

@@ -10769,7 +10769,7 @@
 				)
 			)
 		)
-		(property "FT Position Offset" ""
+		(property "FT Position Offset" "0,-29.21"
 			(at 96.52 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -16172,7 +16172,7 @@
 				)
 			)
 		)
-		(property "FT Position Offset" ""
+		(property "FT Position Offset" "0,-29.21"
 			(at 88.9 148.59 90)
 			(hide yes)
 			(show_name no)
