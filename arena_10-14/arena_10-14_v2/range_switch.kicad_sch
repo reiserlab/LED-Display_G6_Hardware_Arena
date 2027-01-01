@@ -2466,6 +2466,17 @@
 		)
 		(uuid "310ed875-7894-4387-bbca-5bbb40fdcce5")
 	)
+	(hierarchical_label "5V_REF"
+		(shape input)
+		(at 175.26 63.5 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "522c7496-e34b-44a7-ae29-e33ce219a81a")
+	)
 	(hierarchical_label "SUM"
 		(shape passive)
 		(at 77.47 38.1 0)
@@ -5133,16 +5144,5 @@
 				)
 			)
 		)
-	)
-	(hierarchical_label "5V_REF"
-		(shape input)
-		(at 175.26 63.5 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "522c7496-e34b-44a7-ae29-e33ce219a81a")
 	)
 )
