@@ -777,9 +777,9 @@
       "verification": "likely"
     },
     "C81460": {
-      "file": "C81460_10V_\u00b110mV_Precision_Voltage_Reference_SO-8.pdf",
+      "file": "C81460_10V_±10mV_Precision_Voltage_Reference_SO-8.pdf",
       "manufacturer": "",
-      "description": "10V \u00b110mV Precision Voltage Reference, SO-8",
+      "description": "10V ±10mV Precision Voltage Reference, SO-8",
       "value": "REF102AU",
       "datasheet_url": "http://www.ti.com/lit/ds/symlink/ref02.pdf",
       "downloaded_date": "2026-08-17T22:12:00.081514+00:00",
@@ -877,6 +877,52 @@
       "status": "not_found",
       "error": "No LCSC results for 'C2868021'",
       "last_attempt": "2026-08-17T22:13:04.601294+00:00"
+    },
+    "C913836": {
+      "file": "C913836_10V_0.1%_Low_Noise_Precision_Voltage_Reference_SO-8.pdf",
+      "manufacturer": "Texas Instruments",
+      "description": "10V 0.1% 10mA Low Noise Precision Voltage Reference, SO-8",
+      "value": "REF5010AIDR",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/da61bc8b7e8918be91c0198d08a2b9b9.pdf?productCode=C913836",
+      "downloaded_date": "2026-12-31T12:41:00+00:00",
+      "source": "lcsc",
+      "status": "ok",
+      "references": [
+        "U84"
+      ],
+      "verification": "likely",
+      "size_bytes": 5082555
+    },
+    "RB-0515D": {
+      "file": "RB-0515D_Recom_RB_Series_DC-DC_Converter.pdf",
+      "manufacturer": "Recom",
+      "description": "RB series 1 W unregulated DC/DC converter (covers RB-0515D)",
+      "value": "RB-0515D",
+      "datasheet_url": "https://recom-power.com/pdf/Econoline/RB.pdf",
+      "downloaded_date": "2026-12-31T12:45:00+00:00",
+      "source": "manufacturer",
+      "status": "ok",
+      "references": [
+        "U82"
+      ],
+      "verification": "manual",
+      "size_bytes": 1046542
+    },
+    "C2651920": {
+      "file": "C2651920_Quad_SPST_Precision_CMOS_Analog_Switch_TSSOP-16.pdf",
+      "manufacturer": "Vishay",
+      "description": "Quad SPST precision CMOS analog switch, closes on logic high, 25 Ohm, +/-15 V, TSSOP-16",
+      "value": "DG412DQ",
+      "datasheet_url": "https://www.vishay.com/docs/70050/dg411.pdf",
+      "downloaded_date": "2026-12-31T14:00:00+00:00",
+      "source": "lcsc",
+      "status": "ok",
+      "references": [
+        "U120",
+        "U121"
+      ],
+      "verification": "manual",
+      "size_bytes": 272384
     }
   }
 }

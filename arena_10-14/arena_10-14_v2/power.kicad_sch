@@ -7,7 +7,7 @@
 	(title_block
 		(title "G6 Teensy 10-14 Arena")
 		(date "2026-12-31")
-		(rev "v2.0.1")
+		(rev "v2.1")
 		(company "Reiser Lab @ Janelia | HHMI")
 	)
 	(lib_symbols
@@ -8992,7 +8992,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C60133"
+		(property "LCSC Part #" "C15195"
 			(at 128.27 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -9003,7 +9003,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 128.27 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -9014,7 +9014,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB103"
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 128.27 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -10343,7 +10343,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C89632"
+		(property "LCSC Part #" "C13585"
 			(at 195.58 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -10365,7 +10365,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B106KBHNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 195.58 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -12495,7 +12495,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C89632"
+		(property "LCSC Part #" "C13585"
 			(at 228.6 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -12517,7 +12517,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B106KBHNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 228.6 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13057,7 +13057,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C107026"
+		(property "LCSC Part #" "C1532"
 			(at 119.38 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13068,7 +13068,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
 			(at 119.38 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13079,7 +13079,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB223"
+		(property "MPN" "0402B223K500NT"
 			(at 119.38 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -13294,7 +13294,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "B340A"
+		(property "Value" "SS34"
 			(at 189.23 121.6024 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13338,7 +13338,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C64982"
+		(property "LCSC Part #" "C8678"
 			(at 186.69 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -13360,7 +13360,7 @@
 				)
 			)
 		)
-		(property "MPN" "B340A"
+		(property "MPN" "SS34"
 			(at 186.69 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -13464,7 +13464,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C89632"
+		(property "LCSC Part #" "C13585"
 			(at 172.72 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -13486,7 +13486,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B106KBHNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 172.72 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16327,7 +16327,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C105428"
+		(property "LCSC Part #" "C23162"
 			(at 203.2 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -16338,7 +16338,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 203.2 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -16349,7 +16349,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603JR-074K7L"
+		(property "MPN" "0603WAF4701T5E"
 			(at 203.2 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -17909,7 +17909,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2nF, C0G"
+		(property "Value" "2.2nF"
 			(at 164.846 125.984 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17953,7 +17953,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C1845754"
+		(property "LCSC Part #" "C1531"
 			(at 163.83 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -17964,7 +17964,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "KEMET"
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
 			(at 163.83 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -17975,7 +17975,7 @@
 				)
 			)
 		)
-		(property "MPN" "C0402C222J3GACAUTO"
+		(property "MPN" "0402B222K500NT"
 			(at 163.83 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -18156,7 +18156,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C89632"
+		(property "LCSC Part #" "C13585"
 			(at 63.5 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -18178,7 +18178,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B106KBHNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 63.5 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -18663,7 +18663,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C105428"
+		(property "LCSC Part #" "C23162"
 			(at 204.47 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -18674,7 +18674,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 204.47 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -18685,7 +18685,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603JR-074K7L"
+		(property "MPN" "0603WAF4701T5E"
 			(at 204.47 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -19602,7 +19602,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C106205"
+		(property "LCSC Part #" "C1523"
 			(at 97.79 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -19613,7 +19613,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "FH (Guangdong Fenghua Advanced Tech)"
 			(at 97.79 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -19624,7 +19624,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0402KRX7R9BB102"
+		(property "MPN" "0402B102K500NT"
 			(at 97.79 50.8 0)
 			(hide yes)
 			(show_name no)

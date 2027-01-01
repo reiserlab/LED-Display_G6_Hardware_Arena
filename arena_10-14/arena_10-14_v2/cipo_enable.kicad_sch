@@ -7,7 +7,7 @@
 	(title_block
 		(title "G6 Teensy 10-14 Arena")
 		(date "2026-12-31")
-		(rev "v2.0.1")
+		(rev "v2.1")
 		(company "Reiser Lab @ Janelia | HHMI")
 	)
 	(lib_symbols
@@ -3076,7 +3076,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5k"
+		(property "Value" "4.7k"
 			(at 65.024 45.466 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3120,7 +3120,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C5948099"
+		(property "LCSC Part #" "C25900"
 			(at 68.58 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3131,7 +3131,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Viking Tech"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 68.58 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3142,7 +3142,7 @@
 				)
 			)
 		)
-		(property "MPN" "AR02BTC5001"
+		(property "MPN" "0402WGF4701TCE"
 			(at 68.58 44.45 0)
 			(hide yes)
 			(show_name no)
