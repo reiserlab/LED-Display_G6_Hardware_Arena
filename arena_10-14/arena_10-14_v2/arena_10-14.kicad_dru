@@ -1,0 +1,6 @@
+(version 1)
+
+(rule "USB-C internal hole clearance"
+    (condition "A.memberOfFootprint('USB_C_Receptacle_MC-107DMS:USB_C_Receptacle_MC-107DMS*') && B.memberOfFootprint('USB_C_Receptacle_MC-107DMS:USB_C_Receptacle_MC-107DMS*')")
+    (constraint hole_clearance (min 0.18mm))
+)
