@@ -7,7 +7,7 @@
 	(title_block
 		(title "G6 Teensy 10-14 Arena")
 		(date "2026-12-31")
-		(rev "v2.0.2")
+		(rev "v2.1")
 		(company "Reiser Lab @ Janelia | HHMI")
 	)
 	(lib_symbols
@@ -2875,7 +2875,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C89632"
+		(property "LCSC Part #" "C13585"
 			(at 204.47 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -2897,7 +2897,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B106KBHNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 204.47 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -3413,7 +3413,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1001TCE"
+		(property "MPN" "0402WGF4701TCE"
 			(at 73.66 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -5112,7 +5112,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C89632"
+		(property "LCSC Part #" "C13585"
 			(at 204.47 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -5134,7 +5134,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B106KBHNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 204.47 62.23 0)
 			(hide yes)
 			(show_name no)

@@ -7,7 +7,7 @@
 	(title_block
 		(title "G6 Teensy 10-14 Arena")
 		(date "2026-12-31")
-		(rev "v2.0.2")
+		(rev "v2.1")
 		(company "Reiser Lab @ Janelia | HHMI")
 	)
 	(lib_symbols
@@ -2262,7 +2262,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Reference_Voltage:REF102AU"
+		(symbol "Reference_Voltage:REF5010AD"
 			(pin_names
 				(offset 0.254)
 			)
@@ -2272,27 +2272,29 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 0 8.255 0)
+				(at -1.27 8.255 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "REF102AU"
-				(at 3.175 6.35 0)
+			(property "Value" "REF5010AD"
+				(at -1.27 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-				(at 0.635 -6.35 0)
+				(at -1.905 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2304,8 +2306,8 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ref02.pdf"
-				(at 0 0 0)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ref5030a-q1.pdf"
+				(at -1.27 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2316,7 +2318,7 @@
 					)
 				)
 			)
-			(property "Description" "10V ±10mV Precision Voltage Reference, SO-8"
+			(property "Description" "10V 0.1% 10mA Low Noise Precision Voltage Reference, SO-8"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2327,7 +2329,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Precision Voltage Reference 10V"
+			(property "ki_keywords" "Low Noise Precision Voltage Reference 10V"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2349,10 +2351,10 @@
 					)
 				)
 			)
-			(symbol "REF102AU_0_1"
+			(symbol "REF5010AD_0_1"
 				(rectangle
 					(start -7.62 5.08)
-					(end 5.08 -5.08)
+					(end 7.62 -5.08)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -2362,12 +2364,12 @@
 					)
 				)
 			)
-			(symbol "REF102AU_1_1"
+			(symbol "REF5010AD_1_1"
 				(pin no_connect line
-					(at -5.08 -5.08 90)
+					(at -7.62 2.54 0)
 					(length 2.54)
 					(hide yes)
-					(name "NC"
+					(name "DNC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2403,7 +2405,7 @@
 				(pin passive line
 					(at -10.16 0 0)
 					(length 2.54)
-					(name "TEMP"
+					(name "Temp"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2437,9 +2439,9 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -2.54 180)
+					(at 10.16 -2.54 180)
 					(length 2.54)
-					(name "TRIM"
+					(name "Trim/NR"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2455,7 +2457,7 @@
 					)
 				)
 				(pin power_out line
-					(at 7.62 2.54 180)
+					(at 10.16 2.54 180)
 					(length 2.54)
 					(name "Vout"
 						(effects
@@ -2473,7 +2475,7 @@
 					)
 				)
 				(pin no_connect line
-					(at 0 -5.08 90)
+					(at -5.08 -5.08 90)
 					(length 2.54)
 					(hide yes)
 					(name "NC"
@@ -2491,10 +2493,11 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin no_connect line
 					(at 7.62 0 180)
 					(length 2.54)
-					(name "NR"
+					(hide yes)
+					(name "DNC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3580,6 +3583,18 @@
 		(uuid "5dbdfdae-f200-4aaf-8336-9556eb9c48ea")
 	)
 	(junction
+		(at 72.39 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5de9aaf9-a08c-414a-807c-0cbd1ae7e4e0")
+	)
+	(junction
+		(at 223.52 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "672eb1ab-22a0-48f2-acb0-cd8991f275d1")
+	)
+	(junction
 		(at 88.9 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3680,7 +3695,7 @@
 		(uuid "43003eda-bc51-4e80-8b4b-185302ece8e3")
 	)
 	(no_connect
-		(at 64.77 171.45)
+		(at 67.31 171.45)
 		(uuid "627f527e-6163-488e-a17f-3492b92f2556")
 	)
 	(bus_entry
@@ -3947,7 +3962,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 166.37) (xy 96.52 166.37)
+			(xy 72.39 166.37) (xy 96.52 166.37)
 		)
 		(stroke
 			(width 0)
@@ -4617,16 +4632,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 168.91) (xy 72.39 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89d4ad9f-b79f-41d2-9cab-71048c4e3b96")
-	)
-	(wire
-		(pts
 			(xy 254 134.62) (xy 254 146.05)
 		)
 		(stroke
@@ -4717,6 +4722,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 146.05) (xy 223.52 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99704e90-bfb9-454c-b733-c9be1cdf7cf9")
+	)
+	(wire
+		(pts
 			(xy 80.01 119.38) (xy 87.63 119.38)
 		)
 		(stroke
@@ -4734,6 +4749,16 @@
 			(type default)
 		)
 		(uuid "9a28983b-b7bf-4127-9fcd-6d6f3b49b18b")
+	)
+	(wire
+		(pts
+			(xy 67.31 166.37) (xy 72.39 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bcf47e1-6c99-464f-b176-3f3fc83f46b5")
 	)
 	(wire
 		(pts
@@ -4807,6 +4832,16 @@
 	)
 	(wire
 		(pts
+			(xy 245.11 104.14) (xy 254 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a21e0cc4-42a9-45b6-ab8b-769cfa19af60")
+	)
+	(wire
+		(pts
 			(xy 54.61 149.86) (xy 54.61 161.29)
 		)
 		(stroke
@@ -4834,6 +4869,16 @@
 			(type default)
 		)
 		(uuid "a56bf6ac-3239-453e-aaaf-eda3b7fd6794")
+	)
+	(wire
+		(pts
+			(xy 245.11 86.36) (xy 254 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6ff3b40-c0df-4ade-8b9c-5c5d9af6ebc0")
 	)
 	(wire
 		(pts
@@ -5347,7 +5392,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 168.91) (xy 72.39 171.45)
+			(xy 72.39 166.37) (xy 72.39 171.45)
 		)
 		(stroke
 			(width 0)
@@ -5585,6 +5630,16 @@
 		)
 		(uuid "1ad4c4e1-1b87-4243-82c7-a9c466fe401b")
 	)
+	(label "5V_REF"
+		(at 254 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1e28ca5d-80e1-4a46-87de-4090cfa3412f")
+	)
 	(label "A1_DIV"
 		(at 87.63 127 180)
 		(effects
@@ -5604,6 +5659,16 @@
 			(justify left bottom)
 		)
 		(uuid "33d5e40b-356d-4705-a8a4-995aac147a3e")
+	)
+	(label "5V_REF"
+		(at 254 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3cb1c029-7130-4c35-9c7d-d0e0a7de90ff")
 	)
 	(label "RNG.A2_PM5V"
 		(at 194.31 77.47 180)
@@ -5824,6 +5889,16 @@
 			(justify right bottom)
 		)
 		(uuid "cee668da-f542-45a3-9735-456c69f57a37")
+	)
+	(label "5V_REF"
+		(at 213.36 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db1e68d7-7fc6-4ee9-aee4-4dd177ada9fc")
 	)
 	(label "VDD_DAC"
 		(at 68.58 46.99 270)
@@ -6664,7 +6739,7 @@
 	)
 	(symbol
 		(lib_id "power:+15V")
-		(at 54.61 147.32 0)
+		(at 54.61 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6674,7 +6749,7 @@
 		(dnp no)
 		(uuid "12a9c9d2-3b6d-47ab-9e7c-f12e320b0553")
 		(property "Reference" "#PWR0297"
-			(at 54.61 151.13 0)
+			(at 54.61 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6685,7 +6760,7 @@
 			)
 		)
 		(property "Value" "+15V"
-			(at 54.61 143.764 0)
+			(at 54.61 136.144 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6695,7 +6770,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 54.61 147.32 0)
+			(at 54.61 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6706,7 +6781,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 147.32 0)
+			(at 54.61 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6717,7 +6792,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+15V\""
-			(at 54.61 147.32 0)
+			(at 54.61 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6932,7 +7007,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C89632"
+		(property "LCSC Part #" "C13585"
 			(at 118.11 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -6954,7 +7029,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B106KBHNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 118.11 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -7542,7 +7617,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C89632"
+		(property "LCSC Part #" "C13585"
 			(at 223.52 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -7564,7 +7639,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B106KBHNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 223.52 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -8019,6 +8094,132 @@
 			(project "arena_10-14"
 				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a"
 					(reference "R196")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 54.61 143.51 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "38c57543-64cd-4f9f-8326-4899f6bd8535")
+		(property "Reference" "R277"
+			(at 52.832 142.3416 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 52.832 144.653 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 56.388 143.51 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 54.61 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C11702"
+			(at 54.61 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 54.61 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1001TCE"
+			(at 54.61 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
+			(at 54.61 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57a5d39d-cd2a-44c4-8bda-6b63280a3697")
+		)
+		(pin "2"
+			(uuid "f7633cec-0015-46bb-b9a9-7a40a5afe5e8")
+		)
+		(instances
+			(project "arena_10-14"
+				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a"
+					(reference "R277")
 					(unit 1)
 				)
 			)
@@ -8499,7 +8700,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C89632"
+		(property "LCSC Part #" "C13585"
 			(at 254 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8521,7 +8722,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B106KBHNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 254 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -9547,7 +9748,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C89632"
+		(property "LCSC Part #" "C13585"
 			(at 26.67 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -9569,7 +9770,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B106KBHNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 26.67 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -10330,7 +10531,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C140239"
+		(property "LCSC Part #" "C529567"
 			(at 229.87 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -10352,7 +10553,7 @@
 				)
 			)
 		)
-		(property "MPN" "LM4040AIM3-5.0/NOPB"
+		(property "MPN" "LM4040AIM3X-5.0/NOPB"
 			(at 229.87 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -10590,132 +10791,6 @@
 			(project "arena_10-14"
 				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a"
 					(reference "R249")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 72.39 173.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8f8bcbb5-0806-4cb8-bf33-e70581911f94")
-		(property "Reference" "C97"
-			(at 74.93 172.7262 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 74.93 175.2662 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 72.39 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 72.39 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 72.39 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C307331"
-			(at 72.39 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 72.39 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KB54PNC"
-			(at 72.39 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "FT Position Offset" ""
-			(at 72.39 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "909143e1-32e1-42b9-a9ff-8571b1ee37b4")
-		)
-		(pin "1"
-			(uuid "92577826-0081-4629-9cc3-5da6aa7c933d")
-		)
-		(instances
-			(project "arena_10-14"
-				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a"
-					(reference "C97")
 					(unit 1)
 				)
 			)
@@ -11665,7 +11740,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Reference_Voltage:REF102AU")
+		(lib_id "Reference_Voltage:REF5010AD")
 		(at 57.15 168.91 0)
 		(unit 1)
 		(body_style 1)
@@ -11687,7 +11762,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "REF102AU"
+		(property "Value" "REF5010AIDR"
 			(at 56.7533 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11711,7 +11786,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ref02.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ref5010.pdf"
 			(at 57.15 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -11723,7 +11798,7 @@
 				)
 			)
 		)
-		(property "Description" "10V ±10mV Precision Voltage Reference, SO-8"
+		(property "Description" "10V 0.1% 10mA Low Noise Precision Voltage Reference, SO-8"
 			(at 57.15 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -11734,7 +11809,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C81460"
+		(property "LCSC Part #" "C913836"
 			(at 57.15 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -11756,7 +11831,7 @@
 				)
 			)
 		)
-		(property "MPN" "REF102AU/2K5"
+		(property "MPN" "REF5010AIDR"
 			(at 57.15 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -11883,6 +11958,132 @@
 			(project "arena_10-14"
 				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a"
 					(reference "#PWR0314")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 72.39 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b322c342-625a-4af7-955b-ea12d98cd1f3")
+		(property "Reference" "C178"
+			(at 74.93 172.7262 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 74.93 175.2662 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 72.39 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 72.39 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C13585"
+			(at 72.39 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 72.39 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A106KBHNNNE"
+			(at 72.39 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" ""
+			(at 72.39 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "df981cce-26f4-4186-ae70-b90cebb68fbe")
+		)
+		(pin "1"
+			(uuid "b7935956-d935-48db-8a3d-62850843bff7")
+		)
+		(instances
+			(project "arena_10-14"
+				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a"
+					(reference "C178")
 					(unit 1)
 				)
 			)
@@ -12415,6 +12616,85 @@
 			(project "arena_10-14"
 				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a"
 					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 26.67 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c59f2ed0-9be0-4279-a595-9bf779dfe387")
+		(property "Reference" "#FLG09"
+			(at 26.67 147.955 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 26.67 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 26.67 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "be8883fc-9f4b-4589-9a9c-339876c8fa3d")
+		)
+		(instances
+			(project "arena_10-14"
+				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a"
+					(reference "#FLG09")
 					(unit 1)
 				)
 			)
@@ -13506,7 +13786,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C89632"
+		(property "LCSC Part #" "C13585"
 			(at 254 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -13528,7 +13808,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B106KBHNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 254 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -13930,7 +14210,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C89632"
+		(property "LCSC Part #" "C13585"
 			(at 223.52 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -13952,7 +14232,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B106KBHNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 223.52 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -14284,6 +14564,16 @@
 				(justify left)
 			)
 		)
+		(pin "5V_REF" input
+			(at 245.11 104.14 0)
+			(uuid "4c3e1b41-7c8e-4cb9-b7ec-9d39dea437fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "arena_10-14"
 				(path "/056666d2-2c8f-491c-bcad-db3c517779a8/d9742f93-cea2-4d1e-a4e2-1bef85a1b88a"
@@ -14378,6 +14668,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "5V_REF" input
+			(at 245.11 86.36 0)
+			(uuid "bfb8e082-3a84-49ae-bdd5-358755e00bb6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
